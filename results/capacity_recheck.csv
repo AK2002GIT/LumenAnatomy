@@ -1,0 +1,733 @@
+barrel_id,structure_id,kind,ligand_name,r_lig_A,L_lig_A,window_lo_A,window_hi_A,L_pass_A,n_stretches,longest_reachable_A,longest_sealed_A,longest_run_touches_an_end,n_reachable_stretches,n_sealed_stretches,capacity_stacked_A3,capacity_stacked_reachable,stacked_two_A3,stacked_two_reachable,side_by_side_A3,side_by_side_run_A3_A,side_by_side_reachable,side_by_side_run_reachable_A,admits_none_A3,admits_none_reachable
+3R4A,3R4A,crystal,DPH,3.1750,17.9509,-16.6200,14.2000,0.6410,1,0.0000,0.6410,False,0,1,0.0357,0.0000,False,False,True,0.4171,False,0.0000,False,True
+3R4A,3R4A,crystal,Prodan,3.5280,14.6442,-16.6200,14.2000,0.5782,1,0.0000,0.5782,False,0,1,0.0395,0.0000,False,False,True,0.3925,False,0.0000,False,True
+3R4A,3R4A,crystal,TMA-DPH,3.3970,20.1655,-16.6200,14.2000,0.6015,1,0.0000,0.6015,False,0,1,0.0298,0.0000,False,False,True,0.4016,False,0.0000,False,True
+3R4A,3R4A,crystal,Palmitic acid,2.8490,18.3839,-16.6200,14.2000,0.6991,1,0.0000,0.6991,False,0,1,0.0380,0.0000,False,False,True,0.4398,False,0.0000,False,True
+3R4A,3R4A,crystal,Retinol,4.2160,17.6485,-16.6200,14.2000,0.4913,1,0.0000,0.4913,False,0,1,0.0278,0.0000,False,False,True,0.3446,False,0.0000,False,True
+3R4A,3R4A,crystal,Farnesol,3.2350,15.8768,-16.6200,14.2000,0.6304,1,0.0000,0.6304,False,0,1,0.0397,0.0000,False,False,True,0.4129,False,0.0000,False,True
+3R4A,3R4A,crystal,beta-Carotene,4.3620,31.4428,-16.6200,14.2000,0.4863,1,0.0000,0.4863,False,0,1,0.0155,0.0000,False,False,True,0.3345,False,0.0000,False,True
+3R4A,3R4A,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.6200,14.2000,0.5862,1,0.0000,0.5862,False,0,1,0.0300,0.0000,False,False,True,0.3957,False,0.0000,False,True
+3R4A,3R4A,crystal,Nile red,4.2280,15.7220,-16.6200,14.2000,0.4909,1,0.0000,0.4909,False,0,1,0.0312,0.0000,False,False,True,0.3438,False,0.0000,False,True
+3R4A,3R4A,crystal,Coumarin-7,3.9080,17.5939,-16.6200,14.2000,0.5106,1,0.0000,0.5106,False,0,1,0.0290,0.0000,False,False,True,0.3661,False,0.0000,False,True
+3R4A,3R4A,crystal,Methyl orange,3.1480,17.1168,-16.6200,14.2000,0.6459,1,0.0000,0.6459,False,0,1,0.0377,0.0000,False,False,True,0.4190,False,0.0000,False,True
+3R4A,3R4A,crystal,Anthracene,3.2430,11.1511,-16.6200,14.2000,0.6289,1,0.0000,0.6289,False,0,1,0.0564,0.0000,False,False,True,0.4124,False,0.0000,False,True
+4DZL,4DZL,crystal,DPH,3.1750,17.9509,-18.2200,17.6500,0.4264,1,0.0000,0.4264,False,0,1,0.0238,0.0000,False,False,True,0.2677,False,0.0000,False,True
+4DZL,4DZL,crystal,Prodan,3.5280,14.6442,-18.2200,17.6500,0.4087,1,0.0000,0.4087,False,0,1,0.0279,0.0000,False,False,True,0.2397,False,0.0000,False,True
+4DZL,4DZL,crystal,TMA-DPH,3.3970,20.1655,-18.2200,17.6500,0.4153,1,0.0000,0.4153,False,0,1,0.0206,0.0000,False,False,True,0.2474,False,0.0000,False,True
+4DZL,4DZL,crystal,Palmitic acid,2.8490,18.3839,-18.2200,17.6500,0.4427,1,0.0000,0.4427,False,0,1,0.0241,0.0000,False,False,True,0.3003,False,0.0000,False,True
+4DZL,4DZL,crystal,Retinol,4.2160,17.6485,-18.2200,17.6500,0.3744,1,0.0000,0.3744,False,0,1,0.0212,0.0000,False,False,True,0.1991,False,0.0000,False,True
+4DZL,4DZL,crystal,Farnesol,3.2350,15.8768,-18.2200,17.6500,0.4234,1,0.0000,0.4234,False,0,1,0.0267,0.0000,False,False,True,0.2617,False,0.0000,False,True
+4DZL,4DZL,crystal,beta-Carotene,4.3620,31.4428,-18.2200,17.6500,0.3671,1,0.0000,0.3671,False,0,1,0.0117,0.0000,False,False,True,0.1905,False,0.0000,False,True
+4DZL,4DZL,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.2200,17.6500,0.4110,1,0.0000,0.4110,False,0,1,0.0211,0.0000,False,False,True,0.2423,False,0.0000,False,True
+4DZL,4DZL,crystal,Nile red,4.2280,15.7220,-18.2200,17.6500,0.3738,1,0.0000,0.3738,False,0,1,0.0238,0.0000,False,False,True,0.1984,False,0.0000,False,True
+4DZL,4DZL,crystal,Coumarin-7,3.9080,17.5939,-18.2200,17.6500,0.3897,1,0.0000,0.3897,False,0,1,0.0221,0.0000,False,False,True,0.2173,False,0.0000,False,True
+4DZL,4DZL,crystal,Methyl orange,3.1480,17.1168,-18.2200,17.6500,0.4277,1,0.0000,0.4277,False,0,1,0.0250,0.0000,False,False,True,0.2704,False,0.0000,False,True
+4DZL,4DZL,crystal,Anthracene,3.2430,11.1511,-18.2200,17.6500,0.4230,1,0.0000,0.4230,False,0,1,0.0379,0.0000,False,False,True,0.2609,False,0.0000,False,True
+4PN8,4PN8,crystal,DPH,3.1750,17.9509,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Prodan,3.5280,14.6442,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,TMA-DPH,3.3970,20.1655,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Palmitic acid,2.8490,18.3839,-17.9400,17.9300,0.5907,1,0.0000,0.5907,False,0,1,0.0321,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PN8,4PN8,crystal,Retinol,4.2160,17.6485,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Farnesol,3.2350,15.8768,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,beta-Carotene,4.3620,31.4428,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Nile red,4.2280,15.7220,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Coumarin-7,3.9080,17.5939,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Methyl orange,3.1480,17.1168,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN8,4PN8,crystal,Anthracene,3.2430,11.1511,-17.9400,17.9300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN9,4PN9,crystal,DPH,3.1750,17.9509,-16.5500,15.2800,4.1719,4,4.1719,4.0808,True,2,2,0.2324,0.2324,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,Prodan,3.5280,14.6442,-16.5500,15.2800,0.3590,1,0.3590,0.0000,True,1,0,0.0245,0.0245,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,TMA-DPH,3.3970,20.1655,-16.5500,15.2800,0.8154,4,0.8154,0.6898,True,2,2,0.0404,0.0404,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,Palmitic acid,2.8490,18.3839,-16.5500,15.2800,6.5596,4,4.8101,6.5596,False,2,2,0.3568,0.2616,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,Retinol,4.2160,17.6485,-16.5500,15.2800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN9,4PN9,crystal,Farnesol,3.2350,15.8768,-16.5500,15.2800,1.8451,6,1.8451,1.7694,True,2,4,0.1162,0.1162,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,beta-Carotene,4.3620,31.4428,-16.5500,15.2800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN9,4PN9,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.5500,15.2800,0.5018,2,0.5018,0.1664,True,1,1,0.0257,0.0257,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,Nile red,4.2280,15.7220,-16.5500,15.2800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN9,4PN9,crystal,Coumarin-7,3.9080,17.5939,-16.5500,15.2800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PN9,4PN9,crystal,Methyl orange,3.1480,17.1168,-16.5500,15.2800,4.2317,4,4.2196,4.2317,False,2,2,0.2472,0.2465,False,False,False,0.0000,False,0.0000,False,False
+4PN9,4PN9,crystal,Anthracene,3.2430,11.1511,-16.5500,15.2800,1.7220,6,1.7220,1.7032,True,2,4,0.1544,0.1544,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,DPH,3.1750,17.9509,-18.5600,17.7200,6.6142,4,3.0542,6.6142,False,1,3,0.3685,0.1701,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,Prodan,3.5280,14.6442,-18.5600,17.7200,5.0808,4,2.2263,5.0808,False,1,3,0.3469,0.1520,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,TMA-DPH,3.3970,20.1655,-18.5600,17.7200,5.6089,4,2.5021,5.6089,False,1,3,0.2781,0.1241,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,Palmitic acid,2.8490,18.3839,-18.5600,17.7200,8.9113,4,8.3215,8.9113,False,2,2,0.4847,0.4527,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,Retinol,4.2160,17.6485,-18.5600,17.7200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PNA,4PNA,crystal,Farnesol,3.2350,15.8768,-18.5600,17.7200,6.3230,4,2.8920,6.3230,False,1,3,0.3983,0.1821,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,beta-Carotene,4.3620,31.4428,-18.5600,17.7200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PNA,4PNA,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.5600,17.7200,5.2585,4,2.3199,5.2585,False,1,3,0.2695,0.1189,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,Nile red,4.2280,15.7220,-18.5600,17.7200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PNA,4PNA,crystal,Coumarin-7,3.9080,17.5939,-18.5600,17.7200,0.9502,1,0.0000,0.9502,False,0,1,0.0540,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNA,4PNA,crystal,Methyl orange,3.1480,17.1168,-18.5600,17.7200,6.7508,4,3.1316,6.7508,False,1,3,0.3944,0.1830,False,False,False,0.0000,False,0.0000,False,False
+4PNA,4PNA,crystal,Anthracene,3.2430,11.1511,-18.5600,17.7200,6.2848,4,2.8709,6.2848,False,1,3,0.5636,0.2575,False,False,False,0.0000,False,0.0000,False,False
+4PNB,4PNB,crystal,DPH,3.1750,17.9509,-17.5100,16.1600,6.0978,4,0.4158,6.0978,False,1,3,0.3397,0.0232,False,False,False,0.0000,False,0.0000,False,False
+4PNB,4PNB,crystal,Prodan,3.5280,14.6442,-17.5100,16.1600,4.1635,3,0.0000,4.1635,False,0,3,0.2843,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNB,4PNB,crystal,TMA-DPH,3.3970,20.1655,-17.5100,16.1600,5.0686,3,0.0000,5.0686,False,0,3,0.2514,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNB,4PNB,crystal,Palmitic acid,2.8490,18.3839,-17.5100,16.1600,10.2897,3,10.2897,6.5505,True,1,2,0.5597,0.5597,False,False,False,0.0000,False,0.0000,False,False
+4PNB,4PNB,crystal,Retinol,4.2160,17.6485,-17.5100,16.1600,0.0145,1,0.0000,0.0145,False,0,1,0.0008,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNB,4PNB,crystal,Farnesol,3.2350,15.8768,-17.5100,16.1600,5.8015,4,0.2288,5.8015,False,1,3,0.3654,0.0144,False,False,False,0.0000,False,0.0000,False,False
+4PNB,4PNB,crystal,beta-Carotene,4.3620,31.4428,-17.5100,16.1600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PNB,4PNB,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.5100,16.1600,4.5750,3,0.0000,4.5750,False,0,3,0.2344,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNB,4PNB,crystal,Nile red,4.2280,15.7220,-17.5100,16.1600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+4PNB,4PNB,crystal,Coumarin-7,3.9080,17.5939,-17.5100,16.1600,1.9585,3,0.0000,1.9585,False,0,3,0.1113,0.0000,False,False,False,0.0000,False,0.0000,False,True
+4PNB,4PNB,crystal,Methyl orange,3.1480,17.1168,-17.5100,16.1600,6.2415,4,0.5015,6.2415,False,1,3,0.3646,0.0293,False,False,False,0.0000,False,0.0000,False,False
+4PNB,4PNB,crystal,Anthracene,3.2430,11.1511,-17.5100,16.1600,5.7628,4,0.2066,5.7628,False,1,3,0.5168,0.0185,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,DPH,3.1750,17.9509,-17.5800,15.1300,7.1152,3,3.0433,7.1152,False,1,2,0.3964,0.1695,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Prodan,3.5280,14.6442,-17.5800,15.1300,5.5233,3,2.1929,5.5233,False,1,2,0.3772,0.1497,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,TMA-DPH,3.3970,20.1655,-17.5800,15.1300,6.0664,3,2.4789,6.0664,False,1,2,0.3008,0.1229,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Palmitic acid,2.8490,18.3839,-17.5800,15.1300,14.6663,3,14.6663,11.3692,True,2,1,0.7978,0.7978,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Retinol,4.2160,17.6485,-17.5800,15.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6EIK,6EIK,crystal,Farnesol,3.2350,15.8768,-17.5800,15.1300,6.8080,3,2.8778,6.8080,False,1,2,0.4288,0.1813,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,beta-Carotene,4.3620,31.4428,-17.5800,15.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6EIK,6EIK,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.5800,15.1300,5.7068,3,2.2882,5.7068,False,1,2,0.2924,0.1173,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Nile red,4.2280,15.7220,-17.5800,15.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6EIK,6EIK,crystal,Coumarin-7,3.9080,17.5939,-17.5800,15.1300,1.4754,1,1.4754,0.0000,True,1,0,0.0839,0.0839,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Methyl orange,3.1480,17.1168,-17.5800,15.1300,7.2542,3,3.1256,7.2542,False,1,2,0.4238,0.1826,False,False,False,0.0000,False,0.0000,False,False
+6EIK,6EIK,crystal,Anthracene,3.2430,11.1511,-17.5800,15.1300,6.7678,3,2.8565,6.7678,False,1,2,0.6069,0.2562,False,False,False,0.0000,False,0.0000,False,False
+6G65,6G65,crystal,DPH,3.1750,17.9509,-19.0900,19.1000,1.9240,3,0.0000,1.9240,False,0,3,0.1072,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,Prodan,3.5280,14.6442,-19.0900,19.1000,0.6063,3,0.0000,0.6063,False,0,3,0.0414,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,TMA-DPH,3.3970,20.1655,-19.0900,19.1000,1.0686,3,0.0000,1.0686,False,0,3,0.0530,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,Palmitic acid,2.8490,18.3839,-19.0900,19.1000,3.4749,8,0.3948,3.4749,False,1,7,0.1890,0.0215,False,False,False,0.0000,False,0.0000,False,False
+6G65,6G65,crystal,Retinol,4.2160,17.6485,-19.0900,19.1000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6G65,6G65,crystal,Farnesol,3.2350,15.8768,-19.0900,19.1000,1.6816,3,0.0000,1.6816,False,0,3,0.1059,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,beta-Carotene,4.3620,31.4428,-19.0900,19.1000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6G65,6G65,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-19.0900,19.1000,0.7632,3,0.0000,0.7632,False,0,3,0.0391,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,Nile red,4.2280,15.7220,-19.0900,19.1000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6G65,6G65,crystal,Coumarin-7,3.9080,17.5939,-19.0900,19.1000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+6G65,6G65,crystal,Methyl orange,3.1480,17.1168,-19.0900,19.1000,2.0365,3,0.0000,2.0365,False,0,3,0.1190,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G65,6G65,crystal,Anthracene,3.2430,11.1511,-19.0900,19.1000,1.6499,3,0.0000,1.6499,False,0,3,0.1480,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G66,6G66,crystal,DPH,3.1750,17.9509,-18.8400,18.9800,12.6745,4,12.6745,9.0506,True,2,2,0.7061,0.7061,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,Prodan,3.5280,14.6442,-18.8400,18.9800,5.0095,5,1.4121,5.0095,False,2,3,0.3421,0.0964,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,TMA-DPH,3.3970,20.1655,-18.8400,18.9800,7.9135,6,1.9484,7.9135,False,2,4,0.3924,0.0966,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,Palmitic acid,2.8490,18.3839,-18.8400,18.9800,37.5000,1,37.5000,0.0000,True,1,0,2.0398,2.0398,True,True,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,Retinol,4.2160,17.6485,-18.8400,18.9800,1.4469,3,0.0000,1.4469,False,0,3,0.0820,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G66,6G66,crystal,Farnesol,3.2350,15.8768,-18.8400,18.9800,12.4255,4,12.4255,8.4615,True,2,2,0.7826,0.7826,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,beta-Carotene,4.3620,31.4428,-18.8400,18.9800,0.7904,3,0.0000,0.7904,False,0,3,0.0251,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G66,6G66,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.8400,18.9800,5.4025,6,1.5745,5.4025,False,2,4,0.2769,0.0807,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,Nile red,4.2280,15.7220,-18.8400,18.9800,1.3959,3,0.0000,1.3959,False,0,3,0.0888,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G66,6G66,crystal,Coumarin-7,3.9080,17.5939,-18.8400,18.9800,2.7836,3,0.0000,2.7836,False,0,3,0.1582,0.0000,False,False,False,0.0000,False,0.0000,False,True
+6G66,6G66,crystal,Methyl orange,3.1480,17.1168,-18.8400,18.9800,12.8045,4,12.8045,9.4228,True,2,2,0.7481,0.7481,False,False,False,0.0000,False,0.0000,False,False
+6G66,6G66,crystal,Anthracene,3.2430,11.1511,-18.8400,18.9800,12.3968,4,12.3968,8.3982,True,2,2,1.1117,1.1117,False,False,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,DPH,3.1750,17.9509,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.0890,2.0890,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Prodan,3.5280,14.6442,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.5607,2.5607,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,TMA-DPH,3.3970,20.1655,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,1.8596,1.8596,False,False,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Palmitic acid,2.8490,18.3839,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.0398,2.0398,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Retinol,4.2160,17.6485,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.1248,2.1248,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Farnesol,3.2350,15.8768,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.3619,2.3619,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,beta-Carotene,4.3620,31.4428,-18.9000,18.9700,12.9342,3,12.9342,9.7573,True,2,1,0.4114,0.4114,False,False,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,1.9217,1.9217,False,False,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Nile red,4.2280,15.7220,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.3852,2.3852,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Coumarin-7,3.9080,17.5939,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.1314,2.1314,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Methyl orange,3.1480,17.1168,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,2.1908,2.1908,True,True,False,0.0000,False,0.0000,False,False
+6G67,6G67,crystal,Anthracene,3.2430,11.1511,-18.9000,18.9700,37.5000,1,37.5000,0.0000,True,1,0,3.3629,3.3629,True,True,False,0.0000,False,0.0000,False,False
+7A1T,7A1T,crystal,DPH,3.1750,17.9509,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Prodan,3.5280,14.6442,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,TMA-DPH,3.3970,20.1655,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Palmitic acid,2.8490,18.3839,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Retinol,4.2160,17.6485,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Farnesol,3.2350,15.8768,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,beta-Carotene,4.3620,31.4428,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Nile red,4.2280,15.7220,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Coumarin-7,3.9080,17.5939,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Methyl orange,3.1480,17.1168,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7A1T,7A1T,crystal,Anthracene,3.2430,11.1511,-14.8300,15.8200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,DPH,3.1750,17.9509,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Prodan,3.5280,14.6442,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,TMA-DPH,3.3970,20.1655,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Palmitic acid,2.8490,18.3839,-17.5200,17.5200,0.2461,1,0.2461,0.0000,True,1,0,0.0134,0.0134,False,False,False,0.0000,False,0.0000,False,False
+7BAS,7BAS,crystal,Retinol,4.2160,17.6485,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Farnesol,3.2350,15.8768,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,beta-Carotene,4.3620,31.4428,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Nile red,4.2280,15.7220,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Coumarin-7,3.9080,17.5939,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Methyl orange,3.1480,17.1168,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAS,7BAS,crystal,Anthracene,3.2430,11.1511,-17.5200,17.5200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,DPH,3.1750,17.9509,-16.2600,15.4100,1.3294,5,0.6993,1.3294,False,2,3,0.0741,0.0390,False,False,False,0.0000,False,0.0000,False,False
+7BAT,7BAT,crystal,Prodan,3.5280,14.6442,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,TMA-DPH,3.3970,20.1655,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Palmitic acid,2.8490,18.3839,-16.2600,15.4100,5.4119,5,4.5737,5.4119,False,2,3,0.2944,0.2488,False,False,False,0.0000,False,0.0000,False,False
+7BAT,7BAT,crystal,Retinol,4.2160,17.6485,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Farnesol,3.2350,15.8768,-16.2600,15.4100,1.0356,3,0.4871,1.0356,False,1,2,0.0652,0.0307,False,False,False,0.0000,False,0.0000,False,False
+7BAT,7BAT,crystal,beta-Carotene,4.3620,31.4428,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Nile red,4.2280,15.7220,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Coumarin-7,3.9080,17.5939,-16.2600,15.4100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAT,7BAT,crystal,Methyl orange,3.1480,17.1168,-16.2600,15.4100,1.4681,5,0.8033,1.4681,False,2,3,0.0858,0.0469,False,False,False,0.0000,False,0.0000,False,False
+7BAT,7BAT,crystal,Anthracene,3.2430,11.1511,-16.2600,15.4100,0.9950,2,0.4568,0.9950,False,1,1,0.0892,0.0410,False,False,False,0.0000,False,0.0000,False,False
+7BAU,7BAU,crystal,DPH,3.1750,17.9509,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Prodan,3.5280,14.6442,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,TMA-DPH,3.3970,20.1655,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Palmitic acid,2.8490,18.3839,-16.8600,17.2400,2.2359,2,0.5292,2.2359,False,1,1,0.1216,0.0288,False,False,False,0.0000,False,0.0000,False,False
+7BAU,7BAU,crystal,Retinol,4.2160,17.6485,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Farnesol,3.2350,15.8768,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,beta-Carotene,4.3620,31.4428,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Nile red,4.2280,15.7220,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Coumarin-7,3.9080,17.5939,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Methyl orange,3.1480,17.1168,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7BAU,7BAU,crystal,Anthracene,3.2430,11.1511,-16.8600,17.2400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7NFF,7NFF,crystal,DPH,3.1750,17.9509,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,2.0055,2.0055,True,True,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Prodan,3.5280,14.6442,-18.3300,17.9200,35.9757,1,35.9757,0.0000,True,1,0,2.4567,2.4567,True,True,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,TMA-DPH,3.3970,20.1655,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,1.7852,1.7852,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Palmitic acid,2.8490,18.3839,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,1.9582,1.9582,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Retinol,4.2160,17.6485,-18.3300,17.9200,6.8547,4,3.3250,6.8547,False,1,3,0.3884,0.1884,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Farnesol,3.2350,15.8768,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,2.2675,2.2675,True,True,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,beta-Carotene,4.3620,31.4428,-18.3300,17.9200,5.9908,4,2.8130,5.9908,False,1,3,0.1905,0.0895,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,1.8448,1.8448,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Nile red,4.2280,15.7220,-18.3300,17.9200,6.7775,4,3.2747,6.7775,False,1,3,0.4311,0.2083,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Coumarin-7,3.9080,17.5939,-18.3300,17.9200,14.1397,3,14.1397,8.0298,True,1,2,0.8037,0.8037,False,False,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Methyl orange,3.1480,17.1168,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,2.1032,2.1032,True,True,False,0.0000,False,0.0000,False,False
+7NFF,7NFF,crystal,Anthracene,3.2430,11.1511,-18.3300,17.9200,36.0000,1,36.0000,0.0000,True,1,0,3.2284,3.2284,True,True,False,0.0000,False,0.0000,False,False
+7NFG,7NFG,crystal,DPH,3.1750,17.9509,-17.4700,17.7000,6.4404,4,0.4641,6.4404,False,1,3,0.3588,0.0259,False,False,False,0.0000,False,0.0000,False,False
+7NFG,7NFG,crystal,Prodan,3.5280,14.6442,-17.4700,17.7000,4.1293,1,0.0000,4.1293,False,0,1,0.2820,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,TMA-DPH,3.3970,20.1655,-17.4700,17.7000,5.2081,2,0.0000,5.2081,False,0,2,0.2583,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Palmitic acid,2.8490,18.3839,-17.4700,17.7000,14.2033,3,1.8085,14.2033,False,1,2,0.7726,0.0984,False,False,False,0.0000,False,0.0000,False,False
+7NFG,7NFG,crystal,Retinol,4.2160,17.6485,-17.4700,17.7000,0.8051,1,0.0000,0.8051,False,0,1,0.0456,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Farnesol,3.2350,15.8768,-17.4700,17.7000,6.0827,5,0.2738,6.0827,False,1,4,0.3831,0.0172,False,False,False,0.0000,False,0.0000,False,False
+7NFG,7NFG,crystal,beta-Carotene,4.3620,31.4428,-17.4700,17.7000,0.2770,1,0.0000,0.2770,False,0,1,0.0088,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.4700,17.7000,4.5421,1,0.0000,4.5421,False,0,1,0.2328,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Nile red,4.2280,15.7220,-17.4700,17.7000,0.7604,1,0.0000,0.7604,False,0,1,0.0484,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Coumarin-7,3.9080,17.5939,-17.4700,17.7000,2.0408,1,0.0000,2.0408,False,0,1,0.1160,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFG,7NFG,crystal,Methyl orange,3.1480,17.1168,-17.4700,17.7000,6.6176,4,0.5597,6.6176,False,1,3,0.3866,0.0327,False,False,False,0.0000,False,0.0000,False,False
+7NFG,7NFG,crystal,Anthracene,3.2430,11.1511,-17.4700,17.7000,6.0350,5,0.2486,6.0350,False,1,4,0.5412,0.0223,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,DPH,3.1750,17.9509,-18.7400,18.7700,32.7676,1,32.7676,0.0000,True,1,0,1.8254,1.8254,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Prodan,3.5280,14.6442,-18.7400,18.7700,32.1751,1,32.1751,0.0000,True,1,0,2.1971,2.1971,True,True,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,TMA-DPH,3.3970,20.1655,-18.7400,18.7700,32.3964,1,32.3964,0.0000,True,1,0,1.6065,1.6065,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Palmitic acid,2.8490,18.3839,-18.7400,18.7700,33.3908,1,33.3908,0.0000,True,1,0,1.8163,1.8163,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Retinol,4.2160,17.6485,-18.7400,18.7700,6.1828,3,0.0000,6.1828,False,0,3,0.3503,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFI,7NFI,crystal,Farnesol,3.2350,15.8768,-18.7400,18.7700,32.6650,1,32.6650,0.0000,True,1,0,2.0574,2.0574,True,True,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,beta-Carotene,4.3620,31.4428,-18.7400,18.7700,5.5467,3,0.0000,5.5467,False,0,3,0.1764,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFI,7NFI,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.7400,18.7700,32.2582,1,32.2582,0.0000,True,1,0,1.6531,1.6531,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Nile red,4.2280,15.7220,-18.7400,18.7700,6.1292,3,0.0000,6.1292,False,0,3,0.3898,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFI,7NFI,crystal,Coumarin-7,3.9080,17.5939,-18.7400,18.7700,8.4469,4,0.2352,8.4469,False,1,3,0.4801,0.0134,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Methyl orange,3.1480,17.1168,-18.7400,18.7700,32.8161,1,32.8161,0.0000,True,1,0,1.9172,1.9172,False,False,False,0.0000,False,0.0000,False,False
+7NFI,7NFI,crystal,Anthracene,3.2430,11.1511,-18.7400,18.7700,32.6515,1,32.6515,0.0000,True,1,0,2.9281,2.9281,True,True,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,DPH,3.1750,17.9509,-18.6300,17.6500,6.5430,4,2.9925,6.5430,False,1,3,0.3645,0.1667,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,Prodan,3.5280,14.6442,-18.6300,17.6500,5.0333,4,2.1779,5.0333,False,1,3,0.3437,0.1487,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,TMA-DPH,3.3970,20.1655,-18.6300,17.6500,5.5518,3,2.4531,5.5518,False,1,2,0.2753,0.1216,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,Palmitic acid,2.8490,18.3839,-18.6300,17.6500,8.7725,4,4.3516,8.7725,False,1,3,0.4772,0.2367,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,Retinol,4.2160,17.6485,-18.6300,17.6500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7NFJ,7NFJ,crystal,Farnesol,3.2350,15.8768,-18.6300,17.6500,6.2589,4,2.8367,6.2589,False,1,3,0.3942,0.1787,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,beta-Carotene,4.3620,31.4428,-18.6300,17.6500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7NFJ,7NFJ,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.6300,17.6500,5.2100,4,2.2690,5.2100,False,1,3,0.2670,0.1163,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,Nile red,4.2280,15.7220,-18.6300,17.6500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+7NFJ,7NFJ,crystal,Coumarin-7,3.9080,17.5939,-18.6300,17.6500,0.7031,1,0.0000,0.7031,False,0,1,0.0400,0.0000,False,False,False,0.0000,False,0.0000,False,True
+7NFJ,7NFJ,crystal,Methyl orange,3.1480,17.1168,-18.6300,17.6500,6.6808,4,3.0689,6.6808,False,1,3,0.3903,0.1793,False,False,False,0.0000,False,0.0000,False,False
+7NFJ,7NFJ,crystal,Anthracene,3.2430,11.1511,-18.6300,17.6500,6.2220,4,2.8159,6.2220,False,1,3,0.5580,0.2525,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,DPH,3.1750,17.9509,-18.7200,18.7400,21.6531,2,21.6531,0.0000,True,2,0,1.2062,1.2062,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Prodan,3.5280,14.6442,-18.7200,18.7400,20.9919,2,20.9919,0.0000,True,2,0,1.4335,1.4335,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,TMA-DPH,3.3970,20.1655,-18.7200,18.7400,21.2403,2,21.2403,0.0000,True,2,0,1.0533,1.0533,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Palmitic acid,2.8490,18.3839,-18.7200,18.7400,22.2682,2,22.2682,0.0000,True,2,0,1.2113,1.2113,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Retinol,4.2160,17.6485,-18.7200,18.7400,7.3492,4,3.6381,7.3492,False,1,3,0.4164,0.2061,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Farnesol,3.2350,15.8768,-18.7200,18.7400,21.5509,2,21.5509,0.0000,True,2,0,1.3574,1.3574,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,beta-Carotene,4.3620,31.4428,-18.7200,18.7400,6.3467,4,2.9953,6.3467,False,1,3,0.2018,0.0953,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.7200,18.7400,21.0768,2,21.0768,0.0000,True,2,0,1.0801,1.0801,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Nile red,4.2280,15.7220,-18.7200,18.7400,7.2546,4,3.5726,7.2546,False,1,3,0.4614,0.2272,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Coumarin-7,3.9080,17.5939,-18.7200,18.7400,14.1871,3,14.1871,3.6393,True,2,1,0.8064,0.8064,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Methyl orange,3.1480,17.1168,-18.7200,18.7400,21.6991,2,21.6991,0.0000,True,2,0,1.2677,1.2677,False,False,False,0.0000,False,0.0000,False,False
+7NFM,7NFM,crystal,Anthracene,3.2430,11.1511,-18.7200,18.7400,21.5373,2,21.5373,0.0000,True,2,0,1.9314,1.9314,False,False,False,0.0000,False,0.0000,False,False
+8QAA,8QAA,crystal,DPH,3.1750,17.9509,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Prodan,3.5280,14.6442,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,TMA-DPH,3.3970,20.1655,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Palmitic acid,2.8490,18.3839,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Retinol,4.2160,17.6485,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Farnesol,3.2350,15.8768,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,beta-Carotene,4.3620,31.4428,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Nile red,4.2280,15.7220,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Coumarin-7,3.9080,17.5939,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Methyl orange,3.1480,17.1168,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAA,8QAA,crystal,Anthracene,3.2430,11.1511,-15.8700,15.7700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,DPH,3.1750,17.9509,-16.1300,16.1100,0.5470,2,0.0000,0.5470,False,0,2,0.0305,0.0000,False,False,False,0.0000,False,0.0000,False,True
+8QAB,8QAB,crystal,Prodan,3.5280,14.6442,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,TMA-DPH,3.3970,20.1655,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Palmitic acid,2.8490,18.3839,-16.1300,16.1100,3.0907,3,0.0000,3.0907,False,0,3,0.1681,0.0000,False,False,False,0.0000,False,0.0000,False,True
+8QAB,8QAB,crystal,Retinol,4.2160,17.6485,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Farnesol,3.2350,15.8768,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,beta-Carotene,4.3620,31.4428,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Nile red,4.2280,15.7220,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Coumarin-7,3.9080,17.5939,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAB,8QAB,crystal,Methyl orange,3.1480,17.1168,-16.1300,16.1100,0.7929,3,0.0000,0.7929,False,0,3,0.0463,0.0000,False,False,False,0.0000,False,0.0000,False,True
+8QAB,8QAB,crystal,Anthracene,3.2430,11.1511,-16.1300,16.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,DPH,3.1750,17.9509,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Prodan,3.5280,14.6442,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,TMA-DPH,3.3970,20.1655,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Palmitic acid,2.8490,18.3839,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Retinol,4.2160,17.6485,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Farnesol,3.2350,15.8768,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,beta-Carotene,4.3620,31.4428,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Nile red,4.2280,15.7220,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Coumarin-7,3.9080,17.5939,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Methyl orange,3.1480,17.1168,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAC,8QAC,crystal,Anthracene,3.2430,11.1511,-14.3700,12.3300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,DPH,3.1750,17.9509,-12.1400,11.5100,2.5268,3,2.5268,0.9743,True,2,1,0.1408,0.1408,False,False,False,0.0000,False,0.0000,False,False
+8QAD,8QAD,crystal,Prodan,3.5280,14.6442,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,TMA-DPH,3.3970,20.1655,-12.1400,11.5100,0.4410,1,0.4410,0.0000,True,1,0,0.0219,0.0219,False,False,False,0.0000,False,0.0000,False,False
+8QAD,8QAD,crystal,Palmitic acid,2.8490,18.3839,-12.1400,11.5100,3.2824,3,3.2824,2.8894,True,2,1,0.1785,0.1785,False,False,False,0.0000,False,0.0000,False,False
+8QAD,8QAD,crystal,Retinol,4.2160,17.6485,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,Farnesol,3.2350,15.8768,-12.1400,11.5100,2.3071,3,2.3071,0.4893,True,2,1,0.1453,0.1453,False,False,False,0.0000,False,0.0000,False,False
+8QAD,8QAD,crystal,beta-Carotene,4.3620,31.4428,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,Nile red,4.2280,15.7220,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,Coumarin-7,3.9080,17.5939,-12.1400,11.5100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAD,8QAD,crystal,Methyl orange,3.1480,17.1168,-12.1400,11.5100,2.5908,3,2.5908,1.2210,True,2,1,0.1514,0.1514,False,False,False,0.0000,False,0.0000,False,False
+8QAD,8QAD,crystal,Anthracene,3.2430,11.1511,-12.1400,11.5100,2.2754,3,2.2754,0.4288,True,2,1,0.2041,0.2040,False,False,False,0.0000,False,0.0000,False,False
+8QAE,8QAE,crystal,DPH,3.1750,17.9509,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Prodan,3.5280,14.6442,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,TMA-DPH,3.3970,20.1655,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Palmitic acid,2.8490,18.3839,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Retinol,4.2160,17.6485,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Farnesol,3.2350,15.8768,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,beta-Carotene,4.3620,31.4428,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Nile red,4.2280,15.7220,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Coumarin-7,3.9080,17.5939,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Methyl orange,3.1480,17.1168,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAE,8QAE,crystal,Anthracene,3.2430,11.1511,-16.6100,17.9000,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAF,8QAF,crystal,DPH,3.1750,17.9509,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.7826,1.7826,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Prodan,3.5280,14.6442,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.1852,2.1852,True,True,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,TMA-DPH,3.3970,20.1655,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.5869,1.5869,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Palmitic acid,2.8490,18.3839,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.7407,1.7407,False,False,True,1.7826,True,1.7826,False,False
+8QAF,8QAF,crystal,Retinol,4.2160,17.6485,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8132,1.8132,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Farnesol,3.2350,15.8768,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.0155,2.0155,True,True,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,beta-Carotene,4.3620,31.4428,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.0177,1.0177,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.6398,1.6398,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Nile red,4.2280,15.7220,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.0354,2.0354,True,True,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Coumarin-7,3.9080,17.5939,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8188,1.8188,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Methyl orange,3.1480,17.1168,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8695,1.8695,False,False,False,0.0000,False,0.0000,False,False
+8QAF,8QAF,crystal,Anthracene,3.2430,11.1511,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.8697,2.8697,True,True,False,0.0000,False,0.0000,False,False
+8QAG,8QAG,crystal,DPH,3.1750,17.9509,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Prodan,3.5280,14.6442,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,TMA-DPH,3.3970,20.1655,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Palmitic acid,2.8490,18.3839,-14.9000,13.7400,4.7343,5,1.0684,4.7343,False,2,3,0.2575,0.0581,False,False,False,0.0000,False,0.0000,False,False
+8QAG,8QAG,crystal,Retinol,4.2160,17.6485,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Farnesol,3.2350,15.8768,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,beta-Carotene,4.3620,31.4428,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Nile red,4.2280,15.7220,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Coumarin-7,3.9080,17.5939,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Methyl orange,3.1480,17.1168,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAG,8QAG,crystal,Anthracene,3.2430,11.1511,-14.9000,13.7400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAH,8QAH,crystal,DPH,3.1750,17.9509,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.4762,1.4762,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Prodan,3.5280,14.6442,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.8096,1.8096,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,TMA-DPH,3.3970,20.1655,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.3141,1.3141,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Palmitic acid,2.8490,18.3839,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.4415,1.4415,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Retinol,4.2160,17.6485,-15.3100,11.4300,12.4975,2,12.4975,0.0000,True,2,0,0.7081,0.7081,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Farnesol,3.2350,15.8768,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.6691,1.6691,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,beta-Carotene,4.3620,31.4428,-15.3100,11.4300,11.1029,3,11.1029,8.3047,True,2,1,0.3531,0.3531,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.3580,1.3580,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Nile red,4.2280,15.7220,-15.3100,11.4300,12.4386,2,12.4386,0.0000,True,2,0,0.7912,0.7912,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Coumarin-7,3.9080,17.5939,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.5062,1.5062,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Methyl orange,3.1480,17.1168,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,1.5482,1.5482,False,False,False,0.0000,False,0.0000,False,False
+8QAH,8QAH,crystal,Anthracene,3.2430,11.1511,-15.3100,11.4300,26.5000,1,26.5000,0.0000,True,1,0,2.3764,2.3764,True,True,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,DPH,3.1750,17.9509,-15.4500,12.1100,10.0356,3,10.0356,6.6533,True,2,1,0.5591,0.5591,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,Prodan,3.5280,14.6442,-15.4500,12.1100,6.9944,4,1.6895,6.9944,False,2,2,0.4776,0.1154,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,TMA-DPH,3.3970,20.1655,-15.4500,12.1100,9.5398,3,9.5398,5.2709,True,2,1,0.4731,0.4731,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,Palmitic acid,2.8490,18.3839,-15.4500,12.1100,11.0808,3,11.0808,8.8315,True,2,1,0.6027,0.6027,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,Retinol,4.2160,17.6485,-15.4500,12.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAI,8QAI,crystal,Farnesol,3.2350,15.8768,-15.4500,12.1100,9.8944,3,9.8944,6.3270,True,2,1,0.6232,0.6232,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,beta-Carotene,4.3620,31.4428,-15.4500,12.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAI,8QAI,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.4500,12.1100,7.3410,4,1.7778,7.3410,False,2,2,0.3762,0.0911,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,Nile red,4.2280,15.7220,-15.4500,12.1100,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QAI,8QAI,crystal,Coumarin-7,3.9080,17.5939,-15.4500,12.1100,4.8156,2,0.0000,4.8156,False,0,2,0.2737,0.0000,False,False,False,0.0000,False,0.0000,False,True
+8QAI,8QAI,crystal,Methyl orange,3.1480,17.1168,-15.4500,12.1100,10.1032,3,10.1032,6.8110,True,2,1,0.5903,0.5903,False,False,False,0.0000,False,0.0000,False,False
+8QAI,8QAI,crystal,Anthracene,3.2430,11.1511,-15.4500,12.1100,9.8759,3,9.8759,6.2862,True,2,1,0.8856,0.8856,False,False,False,0.0000,False,0.0000,False,False
+8QKD,8QKD,crystal,DPH,3.1750,17.9509,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Prodan,3.5280,14.6442,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,TMA-DPH,3.3970,20.1655,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Palmitic acid,2.8490,18.3839,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Retinol,4.2160,17.6485,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Farnesol,3.2350,15.8768,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,beta-Carotene,4.3620,31.4428,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Nile red,4.2280,15.7220,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Coumarin-7,3.9080,17.5939,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Methyl orange,3.1480,17.1168,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+8QKD,8QKD,crystal,Anthracene,3.2430,11.1511,-16.7200,18.1300,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+9F5A,9F5A,crystal,DPH,3.1750,17.9509,-18.9500,18.8500,22.3728,2,22.3728,0.0000,True,2,0,1.2463,1.2463,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Prodan,3.5280,14.6442,-18.9500,18.8500,21.6732,2,21.6732,0.0000,True,2,0,1.4800,1.4800,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,TMA-DPH,3.3970,20.1655,-18.9500,18.8500,21.9172,2,21.9172,0.0000,True,2,0,1.0869,1.0869,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Palmitic acid,2.8490,18.3839,-18.9500,18.8500,23.2274,2,23.2274,0.0000,True,2,0,1.2635,1.2635,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Retinol,4.2160,17.6485,-18.9500,18.8500,20.5589,2,20.5589,0.0000,True,2,0,1.1649,1.1649,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Farnesol,3.2350,15.8768,-18.9500,18.8500,22.2410,2,22.2410,0.0000,True,2,0,1.4008,1.4009,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,beta-Carotene,4.3620,31.4428,-18.9500,18.8500,12.6815,3,12.6815,5.2744,True,2,1,0.4033,0.4033,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.9500,18.8500,21.7538,2,21.7538,0.0000,True,2,0,1.1148,1.1148,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Nile red,4.2280,15.7220,-18.9500,18.8500,20.5410,2,20.5410,0.0000,True,2,0,1.3065,1.3065,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Coumarin-7,3.9080,17.5939,-18.9500,18.8500,21.0309,2,21.0309,0.0000,True,2,0,1.1954,1.1954,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Methyl orange,3.1480,17.1168,-18.9500,18.8500,22.4324,2,22.4324,0.0000,True,2,0,1.3105,1.3105,False,False,False,0.0000,False,0.0000,False,False
+9F5A,9F5A,crystal,Anthracene,3.2430,11.1511,-18.9500,18.8500,22.2248,2,22.2248,0.0000,True,2,0,1.9931,1.9931,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,DPH,3.1750,17.9509,-16.3900,15.9400,7.5195,3,2.8516,7.5195,False,1,2,0.4189,0.1589,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Prodan,3.5280,14.6442,-16.3900,15.9400,5.6718,3,2.0210,5.6718,False,1,2,0.3873,0.1380,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,TMA-DPH,3.3970,20.1655,-16.3900,15.9400,6.2725,3,2.3025,6.2725,False,1,2,0.3111,0.1142,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Palmitic acid,2.8490,18.3839,-16.3900,15.9400,11.0370,3,4.3866,11.0370,False,1,2,0.6004,0.2386,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Retinol,4.2160,17.6485,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesol,3.2350,15.8768,-16.3900,15.9400,7.1381,3,2.6912,7.1381,False,1,2,0.4496,0.1695,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,beta-Carotene,4.3620,31.4428,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.3900,15.9400,5.8727,3,2.1163,5.8727,False,1,2,0.3009,0.1085,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Nile red,4.2280,15.7220,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Coumarin-7,3.9080,17.5939,-16.3900,15.9400,1.3120,1,1.3120,0.0000,True,1,0,0.0746,0.0746,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Methyl orange,3.1480,17.1168,-16.3900,15.9400,7.7160,3,2.9264,7.7160,False,1,2,0.4508,0.1710,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Hept-I24K,model_CC-Hept-I24K,model,Anthracene,3.2430,11.1511,-16.3900,15.9400,7.0922,3,2.6710,7.0922,False,1,2,0.6360,0.2395,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.2982,2,0.2982,0.0000,True,2,0,0.0166,0.0166,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.2080,5,1.3103,2.2080,False,2,3,0.1201,0.0713,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0519,1,0.0519,0.0000,True,1,0,0.0033,0.0033,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.4397,3,0.4397,0.3349,True,2,1,0.0257,0.0257,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0207,1,0.0207,0.0000,True,1,0,0.0019,0.0019,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.7705,1,0.7705,0.0000,True,1,0,0.0429,0.0429,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.2776,1,0.2776,0.0000,True,1,0,0.0138,0.0138,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.6589,2,1.5817,2.6589,False,1,1,0.1446,0.0860,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.6363,1,0.6363,0.0000,True,1,0,0.0401,0.0401,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.8280,2,0.8280,0.0152,True,1,1,0.0484,0.0484,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.6182,1,0.6182,0.0000,True,1,0,0.0554,0.0554,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,1.9488,2,0.0000,1.9488,False,0,2,0.1060,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,3.9058,2,0.0000,3.9058,False,0,2,0.2125,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.3599,3,0.3599,0.0381,True,2,1,0.0200,0.0201,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.4834,4,1.3557,2.4834,False,2,2,0.1351,0.0737,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0931,1,0.0931,0.0000,True,1,0,0.0059,0.0059,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.4955,3,0.4955,0.3798,True,2,1,0.0289,0.0289,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0601,1,0.0601,0.0000,True,1,0,0.0054,0.0054,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,0.5391,1,0.0000,0.5391,False,0,1,0.0293,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.5332,1,0.5332,0.0000,True,1,0,0.0297,0.0297,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,3.1410,5,1.3981,3.1410,False,2,3,0.1709,0.0761,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.6876,1,0.6876,0.0000,True,1,0,0.0402,0.0402,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.4871,3,0.0000,2.4871,False,0,3,0.1353,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,0.3775,1,0.0000,0.3775,False,0,1,0.0205,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.8741,6,1.1916,2.8741,False,2,4,0.1563,0.0648,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,2.4871,3,0.0000,2.4871,False,0,3,0.1353,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,DPH,3.1750,17.9509,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Prodan,3.5280,14.6442,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,TMA-DPH,3.3970,20.1655,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Palmitic acid,2.8490,18.3839,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Retinol,4.2160,17.6485,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Farnesol,3.2350,15.8768,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,beta-Carotene,4.3620,31.4428,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Nile red,4.2280,15.7220,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Coumarin-7,3.9080,17.5939,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Methyl orange,3.1480,17.1168,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,Anthracene,3.2430,11.1511,-15.9900,16.0200,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,DPH,3.1750,17.9509,-18.8400,18.9800,5.3258,3,1.1668,5.3258,False,1,2,0.2967,0.0650,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Prodan,3.5280,14.6442,-18.8400,18.9800,2.6601,3,0.0008,2.6601,False,1,2,0.1816,0.0001,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,TMA-DPH,3.3970,20.1655,-18.8400,18.9800,3.1826,3,0.3548,3.1826,False,1,2,0.1578,0.0176,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Palmitic acid,2.8490,18.3839,-18.8400,18.9800,7.4094,3,7.4094,7.1995,True,2,1,0.4030,0.4030,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Retinol,4.2160,17.6485,-18.8400,18.9800,0.1024,1,0.0000,0.1024,False,0,1,0.0058,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Farnesol,3.2350,15.8768,-18.8400,18.9800,4.9995,3,0.9009,4.9995,False,1,2,0.3149,0.0567,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,beta-Carotene,4.3620,31.4428,-18.8400,18.9800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-18.8400,18.9800,2.8341,3,0.1185,2.8341,False,1,2,0.1452,0.0061,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Nile red,4.2280,15.7220,-18.8400,18.9800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Coumarin-7,3.9080,17.5939,-18.8400,18.9800,1.3395,1,0.0000,1.3395,False,0,1,0.0761,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Methyl orange,3.1480,17.1168,-18.8400,18.9800,5.4764,3,1.3106,5.4764,False,1,2,0.3199,0.0766,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Anthracene,3.2430,11.1511,-18.8400,18.9800,4.9564,3,0.8693,4.9564,False,1,2,0.4445,0.0780,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,DPH,3.1750,17.9509,-17.4400,17.6900,1.5058,4,0.1912,1.5058,False,1,3,0.0839,0.0106,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Prodan,3.5280,14.6442,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,TMA-DPH,3.3970,20.1655,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Palmitic acid,2.8490,18.3839,-17.4400,17.6900,6.7809,3,1.7221,6.7809,False,1,2,0.3688,0.0937,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Retinol,4.2160,17.6485,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Farnesol,3.2350,15.8768,-17.4400,17.6900,1.0108,4,0.0278,1.0108,False,1,3,0.0637,0.0017,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,beta-Carotene,4.3620,31.4428,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Nile red,4.2280,15.7220,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Coumarin-7,3.9080,17.5939,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Methyl orange,3.1480,17.1168,-17.4400,17.6900,1.8802,4,0.2666,1.8802,False,1,3,0.1098,0.0156,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Anthracene,3.2430,11.1511,-17.4400,17.6900,0.9560,4,0.0060,0.9560,False,1,3,0.0857,0.0005,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,DPH,3.1750,17.9509,-17.4400,17.6900,1.1540,2,0.1899,1.1540,False,1,1,0.0643,0.0106,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Prodan,3.5280,14.6442,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,TMA-DPH,3.3970,20.1655,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Palmitic acid,2.8490,18.3839,-17.4400,17.6900,5.3615,3,1.7154,5.3615,False,1,2,0.2916,0.0933,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Retinol,4.2160,17.6485,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Farnesol,3.2350,15.8768,-17.4400,17.6900,0.8377,2,0.0274,0.8377,False,1,1,0.0528,0.0017,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,beta-Carotene,4.3620,31.4428,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Nile red,4.2280,15.7220,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Coumarin-7,3.9080,17.5939,-17.4400,17.6900,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Methyl orange,3.1480,17.1168,-17.4400,17.6900,1.3128,2,0.2648,1.3128,False,1,1,0.0767,0.0155,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Anthracene,3.2430,11.1511,-17.4400,17.6900,0.7958,2,0.0057,0.7958,False,1,1,0.0714,0.0005,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,DPH,3.1750,17.9509,-16.3900,15.9400,10.0193,4,2.8532,10.0193,False,2,2,0.5582,0.1589,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Prodan,3.5280,14.6442,-16.3900,15.9400,6.9424,4,2.0199,6.9424,False,2,2,0.4741,0.1379,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,TMA-DPH,3.3970,20.1655,-16.3900,15.9400,7.8844,4,2.3005,7.8844,False,2,2,0.3910,0.1141,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Palmitic acid,2.8490,18.3839,-16.3900,15.9400,15.3832,3,15.3832,9.9063,True,2,1,0.8368,0.8368,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Retinol,4.2160,17.6485,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Farnesol,3.2350,15.8768,-16.3900,15.9400,9.6781,4,2.6909,9.6781,False,2,2,0.6096,0.1695,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,beta-Carotene,4.3620,31.4428,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.3900,15.9400,7.2211,4,2.1150,7.2211,False,2,2,0.3700,0.1084,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Nile red,4.2280,15.7220,-16.3900,15.9400,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Coumarin-7,3.9080,17.5939,-16.3900,15.9400,1.6429,2,1.3125,1.6429,False,1,1,0.0934,0.0746,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Methyl orange,3.1480,17.1168,-16.3900,15.9400,10.1728,4,2.9287,10.1728,False,2,2,0.5943,0.1711,False,False,False,0.0000,False,0.0000,False,False
+model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Anthracene,3.2430,11.1511,-16.3900,15.9400,9.6330,4,2.6704,9.6330,False,2,2,0.8639,0.2395,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-5-17,model_sc-CC-5-17,model,DPH,3.1750,17.9509,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Prodan,3.5280,14.6442,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,TMA-DPH,3.3970,20.1655,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Palmitic acid,2.8490,18.3839,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Retinol,4.2160,17.6485,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Farnesol,3.2350,15.8768,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,beta-Carotene,4.3620,31.4428,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Nile red,4.2280,15.7220,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Coumarin-7,3.9080,17.5939,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Methyl orange,3.1480,17.1168,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-17,model_sc-CC-5-17,model,Anthracene,3.2430,11.1511,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,DPH,3.1750,17.9509,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Prodan,3.5280,14.6442,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,TMA-DPH,3.3970,20.1655,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Palmitic acid,2.8490,18.3839,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Retinol,4.2160,17.6485,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Farnesol,3.2350,15.8768,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,beta-Carotene,4.3620,31.4428,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Nile red,4.2280,15.7220,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Coumarin-7,3.9080,17.5939,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Methyl orange,3.1480,17.1168,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-5-77,model_sc-CC-5-77,model,Anthracene,3.2430,11.1511,-12.3100,13.7600,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,DPH,3.1750,17.9509,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Prodan,3.5280,14.6442,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,TMA-DPH,3.3970,20.1655,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Palmitic acid,2.8490,18.3839,-11.1200,10.8500,4.7229,3,0.0000,4.7229,False,0,3,0.2569,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Retinol,4.2160,17.6485,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Farnesol,3.2350,15.8768,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,beta-Carotene,4.3620,31.4428,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Nile red,4.2280,15.7220,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Coumarin-7,3.9080,17.5939,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Methyl orange,3.1480,17.1168,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-67,model_sc-CC-6-67,model,Anthracene,3.2430,11.1511,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,DPH,3.1750,17.9509,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Prodan,3.5280,14.6442,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,TMA-DPH,3.3970,20.1655,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Palmitic acid,2.8490,18.3839,-11.1200,10.8500,4.7229,3,0.0000,4.7229,False,0,3,0.2569,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Retinol,4.2160,17.6485,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Farnesol,3.2350,15.8768,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,beta-Carotene,4.3620,31.4428,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Nile red,4.2280,15.7220,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Coumarin-7,3.9080,17.5939,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Methyl orange,3.1480,17.1168,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-6-90,model_sc-CC-6-90,model,Anthracene,3.2430,11.1511,-11.1200,10.8500,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-7-80,model_sc-CC-7-80,model,DPH,3.1750,17.9509,-12.4900,9.9700,7.7823,2,7.7823,6.6529,True,1,1,0.4335,0.4335,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,Prodan,3.5280,14.6442,-12.4900,9.9700,7.0273,2,7.0273,4.3323,True,1,1,0.4799,0.4799,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,TMA-DPH,3.3970,20.1655,-12.4900,9.9700,7.2889,2,7.2889,5.2773,True,1,1,0.3615,0.3615,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,Palmitic acid,2.8490,18.3839,-12.4900,9.9700,8.8341,3,8.8333,8.8341,False,2,1,0.4805,0.4805,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,Retinol,4.2160,17.6485,-12.4900,9.9700,0.4057,1,0.0000,0.4057,False,0,1,0.0230,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-7-80,model_sc-CC-7-80,model,Farnesol,3.2350,15.8768,-12.4900,9.9700,7.6423,2,7.6423,6.3257,True,1,1,0.4814,0.4814,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,beta-Carotene,4.3620,31.4428,-12.4900,9.9700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-7-80,model_sc-CC-7-80,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.4900,9.9700,7.1162,2,7.1162,4.6074,True,1,1,0.3647,0.3647,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,Nile red,4.2280,15.7220,-12.4900,9.9700,0.1528,1,0.0000,0.1528,False,0,1,0.0097,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-7-80,model_sc-CC-7-80,model,Coumarin-7,3.9080,17.5939,-12.4900,9.9700,5.1576,1,0.0000,5.1576,False,0,1,0.2931,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-7-80,model_sc-CC-7-80,model,Methyl orange,3.1480,17.1168,-12.4900,9.9700,7.8522,2,7.8522,6.8109,True,1,1,0.4587,0.4587,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-80,model_sc-CC-7-80,model,Anthracene,3.2430,11.1511,-12.4900,9.9700,7.6242,2,7.6242,6.2847,True,1,1,0.6837,0.6837,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,DPH,3.1750,17.9509,-12.4900,9.9700,11.9079,2,11.9079,0.0000,True,2,0,0.6634,0.6634,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Prodan,3.5280,14.6442,-12.4900,9.9700,7.9228,2,7.9228,0.0000,True,2,0,0.5410,0.5410,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,TMA-DPH,3.3970,20.1655,-12.4900,9.9700,8.3683,2,8.3683,0.0000,True,2,0,0.4150,0.4150,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Palmitic acid,2.8490,18.3839,-12.4900,9.9700,22.0000,1,22.0000,0.0000,True,1,0,1.1967,1.1967,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Retinol,4.2160,17.6485,-12.4900,9.9700,2.2314,1,0.0000,2.2314,False,0,1,0.1264,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Farnesol,3.2350,15.8768,-12.4900,9.9700,9.3912,2,9.3912,0.0000,True,2,0,0.5915,0.5915,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,beta-Carotene,4.3620,31.4428,-12.4900,9.9700,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.4900,9.9700,8.0596,2,8.0596,0.0000,True,2,0,0.4130,0.4130,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Nile red,4.2280,15.7220,-12.4900,9.9700,2.1139,1,0.0000,2.1139,False,0,1,0.1345,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Coumarin-7,3.9080,17.5939,-12.4900,9.9700,6.1918,2,6.1918,2.5178,True,1,1,0.3519,0.3519,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Methyl orange,3.1480,17.1168,-12.4900,9.9700,22.0000,1,22.0000,0.0000,True,1,0,1.2853,1.2853,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-7-IV,model_sc-CC-7-IV,model,Anthracene,3.2430,11.1511,-12.4900,9.9700,9.2614,2,9.2614,0.0000,True,2,0,0.8305,0.8305,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,DPH,3.1750,17.9509,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2116,1.2116,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Prodan,3.5280,14.6442,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.4852,1.4852,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,TMA-DPH,3.3970,20.1655,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.0786,1.0786,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Palmitic acid,2.8490,18.3839,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.1831,1.1831,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Retinol,4.2160,17.6485,-12.4400,9.5500,10.7624,2,10.7624,0.0000,True,2,0,0.6098,0.6098,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Farnesol,3.2350,15.8768,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.3699,1.3699,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,beta-Carotene,4.3620,31.4428,-12.4400,9.5500,10.1532,2,10.1532,0.0000,True,2,0,0.3229,0.3229,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.1146,1.1146,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Nile red,4.2280,15.7220,-12.4400,9.5500,10.7037,2,10.7037,0.0000,True,2,0,0.6808,0.6808,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Coumarin-7,3.9080,17.5939,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2362,1.2362,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Methyl orange,3.1480,17.1168,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2707,1.2707,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-22,model_sc-CC-8-22,model,Anthracene,3.2430,11.1511,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.9505,1.9505,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,DPH,3.1750,17.9509,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2116,1.2116,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Prodan,3.5280,14.6442,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.4852,1.4852,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,TMA-DPH,3.3970,20.1655,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.0786,1.0786,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Palmitic acid,2.8490,18.3839,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.1831,1.1831,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Retinol,4.2160,17.6485,-12.4400,9.5500,10.7624,2,10.7624,0.0000,True,2,0,0.6098,0.6098,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Farnesol,3.2350,15.8768,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.3699,1.3699,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,beta-Carotene,4.3620,31.4428,-12.4400,9.5500,10.1532,2,10.1532,0.0000,True,2,0,0.3229,0.3229,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.1146,1.1146,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Nile red,4.2280,15.7220,-12.4400,9.5500,10.7037,2,10.7037,0.0000,True,2,0,0.6808,0.6808,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Coumarin-7,3.9080,17.5939,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2362,1.2362,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Methyl orange,3.1480,17.1168,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.2707,1.2707,False,False,False,0.0000,False,0.0000,False,False
+model_sc-CC-8-84,model_sc-CC-8-84,model,Anthracene,3.2430,11.1511,-12.4400,9.5500,21.7500,1,21.7500,0.0000,True,1,0,1.9505,1.9505,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,DPH,3.1750,17.9509,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Prodan,3.5280,14.6442,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,TMA-DPH,3.3970,20.1655,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Palmitic acid,2.8490,18.3839,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Retinol,4.2160,17.6485,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Farnesol,3.2350,15.8768,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,beta-Carotene,4.3620,31.4428,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Nile red,4.2280,15.7220,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Coumarin-7,3.9080,17.5939,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Methyl orange,3.1480,17.1168,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,Anthracene,3.2430,11.1511,-14.7900,13.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,DPH,3.1750,17.9509,-9.8700,8.6800,2.6317,2,0.0000,2.6317,False,0,2,0.1466,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Prodan,3.5280,14.6442,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,TMA-DPH,3.3970,20.1655,-9.8700,8.6800,1.2190,2,0.0000,1.2190,False,0,2,0.0604,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Palmitic acid,2.8490,18.3839,-9.8700,8.6800,8.2557,2,0.0000,8.2557,False,0,2,0.4491,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Retinol,4.2160,17.6485,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Farnesol,3.2350,15.8768,-9.8700,8.6800,2.1653,2,0.0000,2.1653,False,0,2,0.1364,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,beta-Carotene,4.3620,31.4428,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-9.8700,8.6800,0.6479,1,0.0000,0.6479,False,0,1,0.0332,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Nile red,4.2280,15.7220,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Coumarin-7,3.9080,17.5939,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Methyl orange,3.1480,17.1168,-9.8700,8.6800,2.8678,2,0.0000,2.8678,False,0,2,0.1675,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,Anthracene,3.2430,11.1511,-9.8700,8.6800,2.1068,2,0.0000,2.1068,False,0,2,0.1889,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,DPH,3.1750,17.9509,-9.8700,8.6800,2.7989,2,0.0000,2.7989,False,0,2,0.1559,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Prodan,3.5280,14.6442,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,TMA-DPH,3.3970,20.1655,-9.8700,8.6800,0.2403,1,0.0000,0.2403,False,0,1,0.0119,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Palmitic acid,2.8490,18.3839,-9.8700,8.6800,7.5811,2,0.0000,7.5811,False,0,2,0.4124,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Retinol,4.2160,17.6485,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Farnesol,3.2350,15.8768,-9.8700,8.6800,2.0065,3,0.0000,2.0065,False,0,3,0.1264,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,beta-Carotene,4.3620,31.4428,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Nile red,4.2280,15.7220,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Coumarin-7,3.9080,17.5939,-9.8700,8.6800,0.0000,0,0.0000,0.0000,False,0,0,0.0000,0.0000,False,False,False,0.0000,False,0.0000,True,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Methyl orange,3.1480,17.1168,-9.8700,8.6800,3.0781,2,0.0000,3.0781,False,0,2,0.1798,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,Anthracene,3.2430,11.1511,-9.8700,8.6800,1.8873,1,0.0000,1.8873,False,0,1,0.1692,0.0000,False,False,False,0.0000,False,0.0000,False,True
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,DPH,3.1750,17.9509,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.7826,1.7826,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Prodan,3.5280,14.6442,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.1852,2.1852,True,True,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,TMA-DPH,3.3970,20.1655,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.5869,1.5869,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Palmitic acid,2.8490,18.3839,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.7407,1.7407,False,False,True,0.6368,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Retinol,4.2160,17.6485,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8132,1.8132,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Farnesol,3.2350,15.8768,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.0155,2.0155,True,True,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,beta-Carotene,4.3620,31.4428,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.0177,1.0177,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Farnesyl diphosphate (FPP),3.4830,19.5141,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.6398,1.6398,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Nile red,4.2280,15.7220,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.0354,2.0354,True,True,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Coumarin-7,3.9080,17.5939,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8188,1.8188,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Methyl orange,3.1480,17.1168,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,1.8695,1.8695,False,False,False,0.0000,False,0.0000,False,False
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,Anthracene,3.2430,11.1511,-16.4000,15.8200,32.0000,1,32.0000,0.0000,True,1,0,2.8697,2.8697,True,True,False,0.0000,False,0.0000,False,False

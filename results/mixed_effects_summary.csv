@@ -1,0 +1,10 @@
+quantity,value
+reading,Outcome 2
+predictors changing sign,none
+predictors keeping sign,DOCK DOCKVDO GEOM HYDRO LIGSIZE BARRAD
+variance decomposition groupings,"publication, barrel and ligand"
+variance decomposition converged,True
+variance decomposition residual,0.17781556671713017
+variance decomposition var_barrel,0.27210987235012785
+variance decomposition var_ligand,0.20979916527001233
+variance decomposition var_paper,1.1768485775997986e-05

@@ -1,0 +1,13 @@
+ligand_name,file_stem,source_sdf,source_md5,hydrogens_removed,formal_charge,charge_expected,heavy_atoms,max_coordinate_change_A,rotatable_bonds,atom_types,pdbqt_heavy_coordinates_match,smiles_after,pdbqt_md5,error
+DPH,dph,data/ligands/dph.sdf,90bb6cc9e1a8e7e55d4bcf737bb16a7f,0,0,0,18,0.0000,4,A C,True,C(=C\C=C\c1ccccc1)/C=C/c1ccccc1,de771b072212a86ed97316410259eb66,
+Prodan,prodan,data/ligands/prodan.sdf,a11ae181f9eab5e937075b4466477c80,0,0,0,17,0.0000,3,A C N OA,True,CCC(=O)c1ccc2cc(N(C)C)ccc2c1,890b7eeb2bb753408019b978a3c3a0d7,
+TMA-DPH,tma_dph,data/ligands/tma_dph.sdf,48f35af0f0836dc10e261bf320744707,0,1,1,22,0.0000,5,A C N,True,C[N+](C)(C)c1ccc(/C=C/C=C/C=C/c2ccccc2)cc1,ab566e9a5b2e14140a83a2918d87ca6c,
+Palmitic acid,palmitic_acid,data/ligands/palmitic_acid.sdf,c92f9ca298ea2e6698e5750eafa3d05b,1,-1,-1,18,0.0000,14,C OA,True,CCCCCCCCCCCCCCCC(=O)[O-],a84a24d5be5e4d72bc7b468bce5118da,
+Retinol,retinol,data/ligands/retinol.sdf,47e19ac74602632b2887e1defd4aa22c,0,0,0,21,0.0000,6,C HD OA,True,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/CO)C(C)(C)CCC1,5a01735fce4652763a2be2c35151b49b,
+Farnesol,farnesol,data/ligands/farnesol.sdf,dff789d32c1a23b76a12393ec6560156,0,0,0,16,0.0000,8,C HD OA,True,CC(C)=CCC/C(C)=C/CC/C(C)=C/CO,2d2f55c5bbbdbc9bafadc22e0daf19b0,
+beta-Carotene,beta_carotene,data/ligands/beta_carotene.sdf,de1ab4b6316dd9bd9d5dc84e23614ac5,0,0,0,40,0.0000,10,C,True,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(C)/C=C/C2=C(C)CCCC2(C)C)C(C)(C)CCC1,b37f3a84cac02e40550ee1bdc9d4569c,
+Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,data/ligands/farnesyl_diphosphate_fpp.sdf,6764cacd838d49b1efc2977a58fbd80f,3,-3,-3,24,0.0000,11,C OA P,True,CC(C)=CCC/C(C)=C/CC/C(C)=C/CO[P@@](=O)([O-])OP(=O)([O-])[O-],3f1a140474e21cc475b07995ba688bfc,
+Nile red,nile_red,data/ligands/nile_red.sdf,d90f0d1fb6df09bd2f195d1160f5d002,0,0,0,24,0.0000,3,A C N NA OA,True,CCN(CC)c1ccc2nc3c4ccccc4c(=O)cc-3oc2c1,05a744efaa3fa38420d2190c3ec148ab,
+Coumarin-7,coumarin_7,data/ligands/coumarin_7.sdf,ed83ce564ccc6314390ff96dc0af7359,0,0,0,25,0.0000,4,A C HD N NA OA,True,CCN(CC)c1ccc2cc(-c3nc4ccccc4[nH]3)c(=O)oc2c1,8bace730cd5faf59570e79073d76b02b,
+Methyl orange,methyl_orange,data/ligands/methyl_orange.sdf,93a8f6047f60daf746e51e86905d1a4b,0,-1,-1,21,0.0000,4,A C N NA OA S,True,CN(C)c1ccc(/N=N/c2ccc(S(=O)(=O)[O-])cc2)cc1,fac6613134a566ffdb5427b75b973cd4,
+Anthracene,anthracene,data/ligands/anthracene.sdf,6af24d466ded64e3ad6c00d9091713b5,0,0,0,14,0.0000,0,A,True,c1ccc2cc3ccccc3cc2c1,1e46f9c890f98831f13bb1c1ed7af9bb,

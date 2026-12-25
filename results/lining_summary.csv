@@ -1,0 +1,118 @@
+table,group,item,value,note
+by_group,all,barrels,61,
+by_group,all,lining_residues_total,1461,
+by_group,all,lining_per_barrel_median,22.000,
+by_group,all,lining_per_barrel_min,9,
+by_group,all,lining_per_barrel_max,48,
+by_group,all,hydrophobic_fraction_mean,0.982,
+by_group,all,hydrophobic_fraction_sd,0.048,
+by_group,all,hydrophobic_fraction_min,0.814,
+by_group,all,hydrophobic_fraction_max,1.000,
+by_group,all,barrels_all_hydrophobic,52,3R4A 4DZL 4PN8 4PN9 4PNA 4PNB 6G65 6G66 6G67 7A1T 7BAS 7BAT 7BAU 7NFF 7NFG 8QAA 8QAB 8QAC 8QAD 8QAE 8QAF 8QAG 8QAH 8QAI 8QKD 9F5A model_CC-Type2-EEKK-AgIaIdAe-4-AIIA model_CC-Type2-EEKK-AgLaLdAe-4-ALLA model_CC-Type2-EEKK-GgIaIdAe-4-GIIA model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A model_CC-Type2-EEKK-GgLaLdAe-4-GLLA model_CC-Type2-EEKK-LgIaIdAe-4-LIIA model_CC-Type2-EEKK-LgLaLdAe-4-LLLA model_CC-Type2-EEKK-MgIaIdAe-4-MIIA model_CC-Type2-EEKK-MgLaIdAe-4-MLIA model_CC-Type2-EEKK-MgLaLdAe-4-MLLA model_CC-Type2-EEKK-SgIaIdAe-4-SIIA model_CC-Type2-EEKK-SgLaIdAe-4-SLIA model_CC-Type2-EEKK-SgLaLdAe-4-SLLA model_sc-CC-5-17 model_sc-CC-5-77 model_sc-CC-6-67 model_sc-CC-6-90 model_sc-CC-7-80 model_sc-CC-7-IV model_sc-CC-8-22 model_sc-CC-8-84 model_sc-apCC-6-ALLA-lit-loops model_sc-apCC-6-MIIA-inpainting model_sc-apCC-6-SIIA-inpainting model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2
+by_group,all,barrels_with_polar_lining,5,7NFI 7NFJ model_CC-Type2-IaId-I17V-I21Y model_CC-Type2-LaId-I24Y model_CC-Type2-LaId-L21S-I24Y
+by_group,all,barrels_with_charged_lining,4,6EIK 7NFM model_CC-Hept-I24K model_CC-Type2-LaId-I17H
+by_group,all,barrels_with_nonstandard_lining,0,
+by_group,all,pooled_hydrophobic_fraction,0.974,1423 of 1461
+by_group,all,pooled_polar_fraction,0.016,23 of 1461
+by_group,all,pooled_charged_fraction,0.010,15 of 1461
+by_group,all,pooled_other_fraction,0.000,0 of 1461
+by_group,all,layers_total,461,
+by_group,all,layers_one_per_helix,77,
+by_group,all,layers_flagged,384,
+by_group,crystal,barrels,30,
+by_group,crystal,lining_residues_total,827,
+by_group,crystal,lining_per_barrel_median,28.000,
+by_group,crystal,lining_per_barrel_min,9,
+by_group,crystal,lining_per_barrel_max,48,
+by_group,crystal,hydrophobic_fraction_mean,0.983,
+by_group,crystal,hydrophobic_fraction_sd,0.047,
+by_group,crystal,hydrophobic_fraction_min,0.814,
+by_group,crystal,hydrophobic_fraction_max,1.000,
+by_group,crystal,barrels_all_hydrophobic,26,3R4A 4DZL 4PN8 4PN9 4PNA 4PNB 6G65 6G66 6G67 7A1T 7BAS 7BAT 7BAU 7NFF 7NFG 8QAA 8QAB 8QAC 8QAD 8QAE 8QAF 8QAG 8QAH 8QAI 8QKD 9F5A
+by_group,crystal,barrels_with_polar_lining,2,7NFI 7NFJ
+by_group,crystal,barrels_with_charged_lining,2,6EIK 7NFM
+by_group,crystal,barrels_with_nonstandard_lining,0,
+by_group,crystal,pooled_hydrophobic_fraction,0.975,806 of 827
+by_group,crystal,pooled_polar_fraction,0.013,11 of 827
+by_group,crystal,pooled_charged_fraction,0.012,10 of 827
+by_group,crystal,pooled_other_fraction,0.000,0 of 827
+by_group,crystal,layers_total,209,
+by_group,crystal,layers_one_per_helix,67,
+by_group,crystal,layers_flagged,142,
+by_group,model,barrels,31,
+by_group,model,lining_residues_total,634,
+by_group,model,lining_per_barrel_median,19.000,
+by_group,model,lining_per_barrel_min,9,
+by_group,model,lining_per_barrel_max,32,
+by_group,model,hydrophobic_fraction_mean,0.981,
+by_group,model,hydrophobic_fraction_sd,0.049,
+by_group,model,hydrophobic_fraction_min,0.821,
+by_group,model,hydrophobic_fraction_max,1.000,
+by_group,model,barrels_all_hydrophobic,26,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA model_CC-Type2-EEKK-AgLaLdAe-4-ALLA model_CC-Type2-EEKK-GgIaIdAe-4-GIIA model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A model_CC-Type2-EEKK-GgLaLdAe-4-GLLA model_CC-Type2-EEKK-LgIaIdAe-4-LIIA model_CC-Type2-EEKK-LgLaLdAe-4-LLLA model_CC-Type2-EEKK-MgIaIdAe-4-MIIA model_CC-Type2-EEKK-MgLaIdAe-4-MLIA model_CC-Type2-EEKK-MgLaLdAe-4-MLLA model_CC-Type2-EEKK-SgIaIdAe-4-SIIA model_CC-Type2-EEKK-SgLaIdAe-4-SLIA model_CC-Type2-EEKK-SgLaLdAe-4-SLLA model_sc-CC-5-17 model_sc-CC-5-77 model_sc-CC-6-67 model_sc-CC-6-90 model_sc-CC-7-80 model_sc-CC-7-IV model_sc-CC-8-22 model_sc-CC-8-84 model_sc-apCC-6-ALLA-lit-loops model_sc-apCC-6-MIIA-inpainting model_sc-apCC-6-SIIA-inpainting model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2
+by_group,model,barrels_with_polar_lining,3,model_CC-Type2-IaId-I17V-I21Y model_CC-Type2-LaId-I24Y model_CC-Type2-LaId-L21S-I24Y
+by_group,model,barrels_with_charged_lining,2,model_CC-Hept-I24K model_CC-Type2-LaId-I17H
+by_group,model,barrels_with_nonstandard_lining,0,
+by_group,model,pooled_hydrophobic_fraction,0.973,617 of 634
+by_group,model,pooled_polar_fraction,0.019,12 of 634
+by_group,model,pooled_charged_fraction,0.008,5 of 634
+by_group,model,pooled_other_fraction,0.000,0 of 634
+by_group,model,layers_total,252,
+by_group,model,layers_one_per_helix,10,
+by_group,model,layers_flagged,242,
+by_group,peptide,barrels,42,
+by_group,peptide,lining_residues_total,1115,
+by_group,peptide,lining_per_barrel_median,28.000,
+by_group,peptide,lining_per_barrel_min,9,
+by_group,peptide,lining_per_barrel_max,48,
+by_group,peptide,hydrophobic_fraction_mean,0.974,
+by_group,peptide,hydrophobic_fraction_sd,0.056,
+by_group,peptide,hydrophobic_fraction_min,0.814,
+by_group,peptide,hydrophobic_fraction_max,1.000,
+by_group,peptide,barrels_all_hydrophobic,33,3R4A 4DZL 4PN8 4PN9 4PNA 4PNB 6G65 6G66 6G67 7A1T 7BAS 7BAT 7BAU 7NFF 7NFG 8QAA 8QAB 8QAC 9F5A model_CC-Type2-EEKK-AgIaIdAe-4-AIIA model_CC-Type2-EEKK-AgLaLdAe-4-ALLA model_CC-Type2-EEKK-GgIaIdAe-4-GIIA model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A model_CC-Type2-EEKK-GgLaLdAe-4-GLLA model_CC-Type2-EEKK-LgIaIdAe-4-LIIA model_CC-Type2-EEKK-LgLaLdAe-4-LLLA model_CC-Type2-EEKK-MgIaIdAe-4-MIIA model_CC-Type2-EEKK-MgLaIdAe-4-MLIA model_CC-Type2-EEKK-MgLaLdAe-4-MLLA model_CC-Type2-EEKK-SgIaIdAe-4-SIIA model_CC-Type2-EEKK-SgLaIdAe-4-SLIA model_CC-Type2-EEKK-SgLaLdAe-4-SLLA
+by_group,peptide,barrels_with_polar_lining,5,7NFI 7NFJ model_CC-Type2-IaId-I17V-I21Y model_CC-Type2-LaId-I24Y model_CC-Type2-LaId-L21S-I24Y
+by_group,peptide,barrels_with_charged_lining,4,6EIK 7NFM model_CC-Hept-I24K model_CC-Type2-LaId-I17H
+by_group,peptide,barrels_with_nonstandard_lining,0,
+by_group,peptide,pooled_hydrophobic_fraction,0.966,1077 of 1115
+by_group,peptide,pooled_polar_fraction,0.021,23 of 1115
+by_group,peptide,pooled_charged_fraction,0.013,15 of 1115
+by_group,peptide,pooled_other_fraction,0.000,0 of 1115
+by_group,peptide,layers_total,328,
+by_group,peptide,layers_one_per_helix,77,
+by_group,peptide,layers_flagged,251,
+by_group,single_chain,barrels,19,
+by_group,single_chain,lining_residues_total,346,
+by_group,single_chain,lining_per_barrel_median,17.000,
+by_group,single_chain,lining_per_barrel_min,9,
+by_group,single_chain,lining_per_barrel_max,31,
+by_group,single_chain,hydrophobic_fraction_mean,1.000,
+by_group,single_chain,hydrophobic_fraction_sd,0.000,
+by_group,single_chain,hydrophobic_fraction_min,1.000,
+by_group,single_chain,hydrophobic_fraction_max,1.000,
+by_group,single_chain,barrels_all_hydrophobic,19,8QAD 8QAE 8QAF 8QAG 8QAH 8QAI 8QKD model_sc-CC-5-17 model_sc-CC-5-77 model_sc-CC-6-67 model_sc-CC-6-90 model_sc-CC-7-80 model_sc-CC-7-IV model_sc-CC-8-22 model_sc-CC-8-84 model_sc-apCC-6-ALLA-lit-loops model_sc-apCC-6-MIIA-inpainting model_sc-apCC-6-SIIA-inpainting model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2
+by_group,single_chain,barrels_with_polar_lining,0,
+by_group,single_chain,barrels_with_charged_lining,0,
+by_group,single_chain,barrels_with_nonstandard_lining,0,
+by_group,single_chain,pooled_hydrophobic_fraction,1.000,346 of 346
+by_group,single_chain,pooled_polar_fraction,0.000,0 of 346
+by_group,single_chain,pooled_charged_fraction,0.000,0 of 346
+by_group,single_chain,pooled_other_fraction,0.000,0 of 346
+by_group,single_chain,layers_total,133,
+by_group,single_chain,layers_one_per_helix,0,
+by_group,single_chain,layers_flagged,133,
+identity,all,I,733,class hydrophobic; fraction 0.5017; lines in 53 barrels
+identity,all,L,613,class hydrophobic; fraction 0.4196; lines in 40 barrels
+identity,all,V,73,class hydrophobic; fraction 0.0500; lines in 3 barrels
+identity,all,Y,23,class polar; fraction 0.0157; lines in 5 barrels
+identity,all,K,9,class charged; fraction 0.0062; lines in 2 barrels
+identity,all,F,4,class hydrophobic; fraction 0.0027; lines in 1 barrels
+identity,all,H,4,class charged; fraction 0.0027; lines in 1 barrels
+identity,all,E,2,class charged; fraction 0.0014; lines in 1 barrels
+polar_or_charged,all,6EIK,2,AGLU24 EGLU24
+polar_or_charged,all,7NFI,8,ATYR7 BTYR7 A-2TYR7 B-2TYR7 A-3TYR7 B-3TYR7 A-4TYR7 B-4TYR7
+polar_or_charged,all,7NFJ,3,BTYR28 ETYR28 GTYR28
+polar_or_charged,all,7NFM,8,ALYS21 BLYS21 CLYS21 DLYS21 ELYS21 FLYS21 GLYS21 HLYS21
+polar_or_charged,all,model_CC-Hept-I24K,1,BLYS24
+polar_or_charged,all,model_CC-Type2-IaId-I17V-I21Y,5,ATYR21 BTYR21 CTYR21 ETYR21 FTYR21
+polar_or_charged,all,model_CC-Type2-LaId-I17H,4,AHIS17 BHIS17 DHIS17 FHIS17
+polar_or_charged,all,model_CC-Type2-LaId-I24Y,2,DTYR24 FTYR24
+polar_or_charged,all,model_CC-Type2-LaId-L21S-I24Y,5,ATYR24 BTYR24 DTYR24 ETYR24 FTYR24

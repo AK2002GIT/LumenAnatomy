@@ -1,0 +1,7 @@
+item,case_row,barrel_id,ligand_name,value_uM,log10_M,outcome_rank,DOCK,GEOM,HYDRO,P1_rank,P2_rank,P3_rank,note
+borderline,4,4PN8,Prodan,401,-3.396856,73.0,-4.708,2.160,-0.0000,73.0,69.0,58.5,
+borderline,16,4PN8,Farnesol,23.9,-4.621602,71.0,-6.661,1.867,-0.0000,60.0,63.0,58.5,
+borderline,20,4PN9,beta-Carotene,74,-4.130768,72.0,-11.343,2.062,-0.0000,2.0,68.0,58.5,
+repeat_measurement,2,4PN9,DPH,1.6,-5.795880,33.5,-8.736,0.875,-122.0683,,,,"both kept, never averaged"
+repeat_measurement,70,4PN9,DPH,3.2,-5.494850,44.0,-8.736,0.875,-122.0683,,,,"both kept, never averaged"
+hydrophobicity,,,12 ligands,,,,,,,,,,Spearman A_np with XLogP3 = 0.7273 on 12 ligands; 0.6970 on 10 in the stored run; 3 of 12 have an experimental logP

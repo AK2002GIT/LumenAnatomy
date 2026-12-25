@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+tools/
+results/*_work/
+results/logs/*
+!results/logs/lumen_profiles_section1_hole_checks.txt
+data/structures/pdb_raw/

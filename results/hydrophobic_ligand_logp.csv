@@ -1,0 +1,13 @@
+ligand_name,cid_record,cid_parent,A_np_mean_A2,xlogp3_record,experimental_logp_record,url_record,xlogp3_parent,experimental_logp_parent,url_parent,read_on
+DPH,15590,,525.24,6.10,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/15590/property/XLogP/JSON,,,,2026-11-23
+Prodan,107729,,439.75,3.40,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/107729/property/XLogP/JSON,,,,2026-11-23
+TMA-DPH,5706757,5706758,624.11,,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5706757/property/XLogP/JSON,5.40,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5706758/property/XLogP/JSON,2026-11-23
+Palmitic acid,985,,508.62,6.40,log Kow = 7.17 | 7.17 | 5.31,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/985/property/XLogP/JSON,,,,2026-11-23
+Retinol,445354,,562.46,5.70,log Kow = 5.68 | 5.68,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/445354/property/XLogP/JSON,,,,2026-11-23
+Farnesol,445070,,485.58,4.80,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/445070/property/XLogP/JSON,,,,2026-11-23
+beta-Carotene,5280489,,1080.84,13.50,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/5280489/property/XLogP/JSON,,,,2026-11-23
+Farnesyl diphosphate (FPP),445713,,461.19,2.60,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/445713/property/XLogP/JSON,,,,2026-11-23
+Nile red,65182,,500.59,3.80,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/65182/property/XLogP/JSON,,,,2026-11-23
+Coumarin-7,94381,,508.63,4.00,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/94381/property/XLogP/JSON,,,,2026-11-23
+Methyl orange,23673835,11037,401.36,,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/23673835/property/XLogP/JSON,3.30,,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11037/property/XLogP/JSON,2026-11-23
+Anthracene,8418,,376.50,4.40,log Kow = 4.45 | 4.5 (calculated) | 4.68,https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/8418/property/XLogP/JSON,,,,2026-11-23

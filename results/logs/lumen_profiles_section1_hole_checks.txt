@@ -1,0 +1,4 @@
+# HOLE checks on synthetic walls of known radius
+wall R 4.0 | expected 2.150 | narrowest 2.149 | median 2.153 | max 2.165 | PASS
+wall R 6.0 | expected 4.150 | narrowest 4.150 | median 4.151 | max 4.160 | PASS
+wall R 9.0 | expected 7.150 | narrowest 7.150 | median 7.151 | max 7.156 | PASS

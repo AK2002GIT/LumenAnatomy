@@ -1,0 +1,7 @@
+structure_id,barrel_id,role,kind,partner_structure,helices,partner_helices,lining_residues,partner_lining_residues,n_hydrophobic,n_polar,n_charged,n_other,partner_n_hydrophobic,partner_n_polar,partner_n_charged,partner_n_other,frac_hydrophobic,partner_frac_hydrophobic,aligned,positions_lining_half,partner_positions_lining_half,only_here,only_partner,same_positions,identities,partner_identities,layers,partner_layers
+6EIZ,4PN9,side_check,crystal,4PN9,6,6,29,27,29,0,0,0,27,0,0,0,1.000,1.000,1,7 10 14 17 21 24,7 10 14 17 21 24,,,1,I:16 L:13,I:14 L:13,6,6
+7BIM,7A1T,side_check,crystal,7A1T,9,6,50,10,50,0,0,0,10,0,0,0,1.000,1.000,1,7 10 14 17 21 24,14,7 10 17 21 24,,0,I:24 L:26,I:3 L:7,7,7
+7BAW,7BAT,side_check,crystal,7BAT,7,6,32,32,32,0,0,0,32,0,0,0,1.000,1.000,1,7 10 14 17 21,7 10 14 17 21 24,,24,0,I:32,I:32,13,6
+control_4PN9_from_4PNB,4PN9,control,model,4PN9,6,6,24,27,24,0,0,0,27,0,0,0,1.000,1.000,1,7 10 14 17 21 24 28,7 10 14 17 21 24,28,,0,I:9 L:15,I:14 L:13,9,6
+control_7NFI_from_7NFF,7NFI,control,model,7NFI,8,8,47,48,42,5,0,0,40,8,0,0,0.894,0.833,1,7 10 14 17 21 28,7 10 14 17 21 28,,,1,I:18 L:24 Y:5,I:16 L:24 Y:8,8,6
+control_8QAE_from_8QAD,8QAE,control,model,8QAE,6,6,10,31,10,0,0,0,31,0,0,0,1.000,1.000,0,,,,,,L:10,L:31,6,16

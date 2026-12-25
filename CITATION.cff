@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Lumen anatomy: code and data for small-molecule outcomes in de novo designed alpha-helical barrels"
+authors:
+  - family-names: Balasundar
+    given-names: Anishkiran
+    orcid: "https://orcid.org/0009-0007-7056-5356"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/AK2002GIT/LumenAnatomy"
+keywords:
+  - de novo protein design
+  - alpha-helical barrels
+  - molecular docking
+  - lumen geometry

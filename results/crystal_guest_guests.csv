@@ -1,0 +1,13 @@
+structure_id,barrel_id,role,label_asym_id,component,description,n_heavy_atoms,elements,centroid_x_A,centroid_y_A,centroid_z_A,s_A,radial_A,window_lo_A,window_hi_A,inside_window,local_HOLE_radius_A,probe_A,margin_A,location,borderline,re_docked,not_docked_because
+6EIZ,4PN9,side_check,G,FOF,"(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol",16,C O,77.303,396.742,118.395,-3.608,0.355,-16.74,17.35,True,2.761,1.4,3.806,lumen,False,True,
+7BAT,7BAT,primary,D,POL,N-PROPANOL,4,C O,19.910,21.224,26.000,4.507,0.148,-16.26,15.41,True,2.938,1.4,4.190,lumen,False,True,
+7BAT,7BAT,primary,D-2,POL,N-PROPANOL,4,C O,19.977,21.512,26.000,4.507,0.148,-16.26,15.41,True,2.938,1.4,4.190,lumen,False,True,
+7BAT,7BAT,primary,E,POL,N-PROPANOL,4,C O,20.435,21.669,36.462,14.969,0.576,-16.26,15.41,True,3.136,1.4,3.960,lumen,True,True,
+7BAT,7BAT,primary,E-2,POL,N-PROPANOL,4,C O,19.452,21.067,36.462,14.969,0.576,-16.26,15.41,True,3.136,1.4,3.960,lumen,True,True,
+7BAT,7BAT,primary,F,POL,N-PROPANOL,4,C O,19.824,21.008,12.268,-9.225,0.380,-16.26,15.41,True,3.253,1.4,4.273,lumen,False,True,
+7BAT,7BAT,primary,F-2,POL,N-PROPANOL,4,C O,20.063,21.729,12.268,-9.225,0.380,-16.26,15.41,True,3.253,1.4,4.273,lumen,False,True,
+7BAW,7BAT,side_check,H,POL,N-PROPANOL,4,C O,1.402,38.045,11.979,-10.600,0.546,-17.81,17.46,True,3.819,1.4,4.674,lumen,False,True,
+7BAW,7BAT,side_check,K,POL,N-PROPANOL,4,C O,1.098,37.742,16.081,-6.524,0.149,-17.81,17.46,True,3.669,1.4,4.920,lumen,False,True,
+7BAW,7BAT,side_check,M,POL,N-PROPANOL,4,C O,1.807,38.424,32.261,9.667,0.674,-17.81,17.46,True,3.442,1.4,4.169,lumen,False,True,
+8QAB,8QAB,primary,G,P8R,1-methoxy-2-[2-[2-[2-[2-[2-[2-[2-[2-[2-(2-methoxyethoxy)ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethane,36,C O,8.444,29.463,12.933,1.717,0.021,-16.13,16.11,True,2.729,1.4,4.108,lumen,False,True,
+8QAE,8QAE,primary,C,P5R,2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-(2-hydroxyethyloxy)ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethanol,31,C O,17.318,0.801,4.011,0.425,0.366,-16.61,17.90,True,2.387,1.4,3.421,lumen,False,True,

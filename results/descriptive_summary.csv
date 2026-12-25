@@ -1,0 +1,6 @@
+item,output,n,note
+score-term dissection,results\vina_score_terms.csv,0,"route: route not verified; description only, no pass-or-fail rule"
+loading map,results\loading_map.csv,732,PREDICTION ONLY. No statistic may ever be computed on it
+two-molecule capacity,results\capacity.csv,732,stacked and side-by-side both reported; neither is primary
+catalytic-position map,results\catalytic_positions.csv,16071,conditional on DPH primary and the named bulk model; tolerance band 0.5057110010851122
+bulk model reach table,results\reach_table.csv,20,"wwPDB Chemical Component Dictionary, cross-checked against PDBFixer in angstrom and against Levitt 1976 in rank order"

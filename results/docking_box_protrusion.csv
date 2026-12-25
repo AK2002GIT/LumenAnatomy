@@ -1,0 +1,25 @@
+pair_n,barrel_id,structure_id,ligand_name,run_id,scoring,heavy_atoms,atoms_outside_primary_box,worst_overshoot_A,atoms_outside_map_box,note
+1,3R4A,3R4A,DPH,ad4,ad4,18,2,0.232,0,"inside the AutoGrid map box, which is the searched space for ad4"
+4,4DZL,4DZL,DPH,DOCK,vina,18,1,0.131,0,
+4,4DZL,4DZL,DPH,repeat,vina,18,1,0.131,0,
+4,4DZL,4DZL,DPH,seed2,vina,18,1,0.152,0,
+4,4DZL,4DZL,DPH,exh8,vina,18,1,0.143,0,
+4,4DZL,4DZL,DPH,exh64,vina,18,1,0.087,0,
+4,4DZL,4DZL,DPH,ad4,ad4,18,8,0.340,0,"inside the AutoGrid map box, which is the searched space for ad4"
+5,4DZL,4DZL,Nile red,DOCK,vina,24,4,0.152,0,
+5,4DZL,4DZL,Nile red,repeat,vina,24,4,0.152,0,
+5,4DZL,4DZL,Nile red,seed2,vina,24,4,0.151,0,
+5,4DZL,4DZL,Nile red,exh8,vina,24,2,0.127,0,
+5,4DZL,4DZL,Nile red,exh64,vina,24,4,0.151,0,
+5,4DZL,4DZL,Nile red,vinardo,vinardo,24,1,0.125,0,
+5,4DZL,4DZL,Nile red,ad4,ad4,24,4,0.340,0,"inside the AutoGrid map box, which is the searched space for ad4"
+6,4DZL,4DZL,Prodan,seed2,vina,17,1,0.058,0,
+11,4PN8,4PN8,Retinol,seed2,vina,21,1,0.023,0,
+11,4PN8,4PN8,Retinol,vinardo,vinardo,21,2,0.127,0,
+13,4PN8,4PN8,beta-Carotene,vinardo,vinardo,40,1,0.127,0,
+57,7NFJ,7NFJ,Nile red,vinardo,vinardo,24,2,0.114,0,
+60,8QAA,8QAA,DPH,DOCK,vina,18,2,0.043,0,
+60,8QAA,8QAA,DPH,repeat,vina,18,2,0.043,0,
+60,8QAA,8QAA,DPH,exh8,vina,18,2,0.098,0,
+60,8QAA,8QAA,DPH,exh64,vina,18,2,0.078,0,
+60,8QAA,8QAA,DPH,vinardo,vinardo,18,2,0.098,0,

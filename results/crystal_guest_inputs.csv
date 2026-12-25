@@ -1,0 +1,5 @@
+structure_id,component,label_asym_id,what,detail,error
+,FOF,,ligand prepared,CC(=CCC/C(=C/CC/C(=C/CO)/C)/C)C,
+,P5R,,ligand prepared,C(COCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCO)O,
+,P8R,,ligand prepared,COCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOC,
+,POL,,ligand prepared,CCCO,

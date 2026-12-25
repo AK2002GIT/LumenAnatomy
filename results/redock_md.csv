@@ -1,0 +1,11 @@
+start,dG_mean_kcal,dG_se_kcal,rmsd_pooled_median_A
+6EIZ_crystal,-40.139,0.333,1.139
+6EIZ_vina,-40.333,0.836,9.175
+6EIZ_ad4,-40.734,0.630,3.596
+4PN9_crystal,-40.771,0.667,2.181
+4PN9_vina,-39.224,0.962,12.341
+4PN9_ad4,-40.223,1.284,11.557
+
+verdict_6EIZ,FAIL
+verdict_4PN9,FAIL
+C1_MD,FAIL

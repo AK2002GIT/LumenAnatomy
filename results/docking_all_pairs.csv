@@ -1,0 +1,111 @@
+pair_n,barrel_id,structure_id,kind,ligand_name,ligand_stem,case_rows,pose_control,P1_vina_kcal_mol,P1_V_vinardo_kcal_mol,ad4_kcal_mol,repeat_kcal_mol,seed2_kcal_mol,exh8_kcal_mol,exh64_kcal_mol,vina_family_range_kcal_mol,repeat_identical_file,runs_done,runs_failed,pair_seconds
+1,3R4A,3R4A,crystal,DPH,dph,1,failed pose control,-4.755,-4.656,-5.145,-4.755,-4.732,-4.746,-4.768,0.112,True,7,0,62.5
+2,3R4A,3R4A,crystal,Prodan,prodan,1,failed pose control,-5.186,-5.212,-4.714,-5.186,-5.193,-5.187,-5.194,0.026,True,7,0,48.5
+3,4DZL,4DZL,crystal,Anthracene,anthracene,1,failed pose control,-6.626,-7.202,-5.324,-6.626,-6.618,-6.626,-6.626,0.584,True,7,0,16.0
+4,4DZL,4DZL,crystal,DPH,dph,3,failed pose control,-3.983,-4.438,-4.254,-3.983,-4.012,-3.992,-3.980,0.458,True,7,0,60.0
+5,4DZL,4DZL,crystal,Nile red,nile_red,1,failed pose control,-3.844,-3.016,-4.853,-3.844,-3.770,-3.337,-3.848,0.832,True,7,0,73.0
+6,4DZL,4DZL,crystal,Prodan,prodan,1,failed pose control,-5.473,-5.401,-5.042,-5.473,-5.415,-5.454,-5.454,0.072,True,7,0,52.5
+7,4PN8,4PN8,crystal,DPH,dph,1,failed pose control,-10.082,-9.230,-9.246,-10.082,-10.086,-10.044,-10.082,0.856,True,7,0,35.6
+8,4PN8,4PN8,crystal,Farnesol,farnesol,1,failed pose control,-6.661,-5.366,-6.350,-6.661,-6.686,-6.635,-6.693,1.327,True,7,0,72.9
+9,4PN8,4PN8,crystal,Palmitic acid,palmitic_acid,1,failed pose control,-6.738,-6.308,-6.137,-6.738,-6.619,-6.584,-6.738,0.430,True,7,0,131.1
+10,4PN8,4PN8,crystal,Prodan,prodan,1,failed pose control,-4.708,-3.503,-6.624,-4.708,-4.826,-4.708,-4.792,1.323,True,7,0,35.9
+11,4PN8,4PN8,crystal,Retinol,retinol,1,failed pose control,-5.568,-4.162,-8.477,-5.568,-5.628,-5.510,-5.568,1.466,True,7,0,79.0
+12,4PN8,4PN8,crystal,TMA-DPH,tma_dph,1,failed pose control,-8.994,-5.934,-9.440,-8.994,-9.000,-9.014,-8.969,3.080,True,7,0,56.0
+13,4PN8,4PN8,crystal,beta-Carotene,beta_carotene,1,failed pose control,-3.001,5.261,-8.622,-3.001,-2.968,-3.027,-3.001,8.288,True,7,0,346.0
+14,4PN9,4PN9,crystal,Anthracene,anthracene,1,failed pose control,-8.620,-7.978,-6.686,-8.620,-8.618,-8.619,-8.620,0.642,True,7,0,12.1
+15,4PN9,4PN9,crystal,DPH,dph,3,failed pose control,-8.736,-8.693,-7.612,-8.736,-8.732,-8.702,-8.727,0.043,True,7,0,36.9
+16,4PN9,4PN9,crystal,Farnesol,farnesol,1,failed pose control,-6.511,-6.402,-5.257,-6.511,-6.550,-6.471,-6.511,0.148,True,7,0,57.7
+17,4PN9,4PN9,crystal,Nile red,nile_red,1,failed pose control,-8.358,-5.047,-8.314,-8.358,-8.377,-8.375,-8.363,3.330,True,7,0,38.6
+18,4PN9,4PN9,crystal,Palmitic acid,palmitic_acid,1,failed pose control,-5.929,-5.625,-5.237,-5.929,-5.831,-5.707,-5.929,0.304,True,7,0,103.2
+19,4PN9,4PN9,crystal,Prodan,prodan,1,failed pose control,-7.201,-5.601,-6.485,-7.201,-7.219,-7.223,-7.201,1.622,True,7,0,27.4
+20,4PN9,4PN9,crystal,Retinol,retinol,1,failed pose control,-8.329,-6.884,-8.185,-8.329,-8.354,-8.324,-8.329,1.470,True,7,0,54.6
+21,4PN9,4PN9,crystal,TMA-DPH,tma_dph,1,failed pose control,-9.228,-8.473,-7.565,-9.228,-9.208,-9.195,-9.246,0.773,True,7,0,47.8
+22,4PN9,4PN9,crystal,beta-Carotene,beta_carotene,1,failed pose control,-11.343,-10.030,-14.473,-11.343,-11.325,-11.315,-11.343,1.313,True,7,0,216.3
+23,4PNA,4PNA,crystal,DPH,dph,3,failed pose control,-8.337,-8.076,-6.956,-8.337,-8.317,-8.317,-8.337,0.261,True,7,0,39.8
+24,4PNA,4PNA,crystal,Farnesol,farnesol,1,failed pose control,-5.929,-5.476,-4.705,-5.929,-6.047,-6.063,-5.929,0.587,True,7,0,57.0
+25,4PNA,4PNA,crystal,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1,failed pose control,-7.026,-5.723,-6.222,-7.026,-7.019,-6.990,-7.026,1.303,True,7,0,111.3
+26,4PNA,4PNA,crystal,Nile red,nile_red,1,failed pose control,-8.376,-5.720,-7.652,-8.376,-8.357,-8.308,-8.366,2.656,True,7,0,38.4
+27,4PNA,4PNA,crystal,Palmitic acid,palmitic_acid,1,failed pose control,-5.745,-4.912,-4.312,-5.745,-5.857,-5.745,-5.808,0.945,True,7,0,105.6
+28,4PNA,4PNA,crystal,Prodan,prodan,1,failed pose control,-6.880,-5.441,-5.840,-6.880,-6.882,-6.872,-6.869,1.441,True,7,0,30.0
+29,4PNA,4PNA,crystal,Retinol,retinol,1,failed pose control,-7.604,-6.602,-7.726,-7.604,-7.634,-7.556,-7.663,1.061,True,7,0,62.4
+30,4PNA,4PNA,crystal,TMA-DPH,tma_dph,1,failed pose control,-8.491,-7.354,-7.142,-8.491,-8.467,-8.463,-8.533,1.179,True,7,0,55.4
+31,4PNA,4PNA,crystal,beta-Carotene,beta_carotene,1,failed pose control,-11.732,-10.402,-14.212,-11.732,-11.759,-11.732,-11.719,1.357,True,7,0,231.4
+32,4PNB,4PNB,crystal,DPH,dph,2,failed pose control,-8.401,-7.652,-6.792,-8.401,-8.408,-8.391,-8.409,0.757,True,7,0,35.9
+33,4PNB,4PNB,crystal,Nile red,nile_red,1,failed pose control,-7.910,-5.347,-7.393,-7.910,-7.893,-7.875,-7.910,2.563,True,7,0,42.4
+34,6EIK,6EIK,crystal,DPH,dph,1,failed pose control,-7.882,-7.589,-6.435,-7.882,-7.922,-7.876,-7.889,0.333,True,7,0,36.0
+35,6EIK,6EIK,crystal,Farnesol,farnesol,1,failed pose control,-5.722,-5.281,-4.232,-5.722,-5.770,-5.977,-5.742,0.696,True,7,0,62.3
+36,6EIK,6EIK,crystal,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1,failed pose control,-6.346,-4.999,-6.459,-6.346,-6.408,-6.625,-6.346,1.626,True,7,0,134.3
+37,6EIK,6EIK,crystal,TMA-DPH,tma_dph,1,failed pose control,-8.124,-6.900,-8.426,-8.124,-8.099,-8.111,-8.124,1.224,True,7,0,55.9
+38,6G65,6G65,crystal,DPH,dph,1,failed pose control,-9.665,-8.649,-7.375,-9.665,-9.644,-9.665,-9.665,1.016,True,7,0,36.3
+39,6G65,6G65,crystal,Nile red,nile_red,1,failed pose control,-9.062,-5.093,-7.870,-9.062,-9.092,-8.958,-9.079,3.999,True,7,0,41.4
+40,6G66,6G66,crystal,Anthracene,anthracene,1,failed pose control,-7.700,-7.182,-5.815,-7.700,-7.709,-7.751,-7.706,0.569,True,7,0,12.7
+41,6G66,6G66,crystal,Coumarin-7,coumarin_7,1,failed pose control,-8.929,-6.708,-7.304,-8.929,-8.864,-8.891,-8.910,2.221,True,7,0,62.3
+42,6G66,6G66,crystal,DPH,dph,1,failed pose control,-8.942,-8.074,-6.850,-8.942,-8.955,-8.942,-8.963,0.889,True,7,0,37.4
+43,6G66,6G66,crystal,Methyl orange,methyl_orange,1,failed pose control,-7.057,-4.724,-6.419,-7.057,-7.053,-7.075,-7.069,2.351,True,7,0,48.3
+44,6G66,6G66,crystal,Nile red,nile_red,1,failed pose control,-9.290,-6.644,-7.329,-9.290,-9.262,-9.290,-9.290,2.646,True,7,0,41.5
+45,6G67,6G67,crystal,DPH,dph,1,failed pose control,-7.027,-6.406,-5.437,-7.027,-7.065,-7.028,-7.043,0.659,True,7,0,38.3
+46,7A1T,7A1T,crystal,DPH,dph,1,failed pose control,-4.939,-4.964,-6.363,-4.939,-4.957,-4.939,-4.938,0.026,True,7,0,59.9
+47,7BAS,7BAS,crystal,DPH,dph,1,failed pose control,-6.624,-5.506,-8.843,-6.624,-6.643,-6.661,-6.624,1.155,True,7,0,39.3
+48,7BAT,7BAT,crystal,DPH,dph,1,failed pose control,-8.899,-8.528,-7.626,-8.899,-8.903,-8.882,-8.864,0.375,True,7,0,35.7
+49,7BAU,7BAU,crystal,DPH,dph,1,failed pose control,-9.893,-9.033,-8.859,-9.893,-9.896,-9.931,-9.896,0.898,True,7,0,36.8
+50,7NFF,7NFF,crystal,DPH,dph,1,failed pose control,-6.914,-6.464,-5.388,-6.914,-6.871,-6.932,-6.913,0.468,True,7,0,39.0
+51,7NFF,7NFF,crystal,Nile red,nile_red,1,failed pose control,-6.714,-4.783,-5.838,-6.714,-6.725,-6.693,-6.702,1.942,True,7,0,45.2
+52,7NFG,7NFG,crystal,DPH,dph,1,failed pose control,-8.611,-8.937,-7.469,-8.611,-8.635,-8.600,-8.611,0.337,True,7,0,37.6
+53,7NFG,7NFG,crystal,Nile red,nile_red,1,failed pose control,-7.507,-4.394,-7.834,-7.507,-7.543,-7.506,-7.550,3.156,True,7,0,43.6
+54,7NFI,7NFI,crystal,DPH,dph,1,failed pose control,-7.095,-6.546,-5.478,-7.095,-7.104,-7.095,-7.102,0.558,True,7,0,39.3
+55,7NFI,7NFI,crystal,Nile red,nile_red,1,failed pose control,-7.152,-5.658,-5.967,-7.152,-7.145,-7.168,-7.150,1.510,True,7,0,45.1
+56,7NFJ,7NFJ,crystal,DPH,dph,1,failed pose control,-8.863,-8.525,-7.441,-8.863,-8.887,-8.863,-8.863,0.362,True,7,0,37.2
+57,7NFJ,7NFJ,crystal,Nile red,nile_red,1,failed pose control,-8.552,-6.176,-8.137,-8.552,-8.573,-8.490,-8.553,2.397,True,7,0,44.5
+58,7NFM,7NFM,crystal,DPH,dph,1,failed pose control,-6.853,-6.251,-5.089,-6.853,-6.859,-6.821,-6.853,0.608,True,7,0,35.8
+59,7NFM,7NFM,crystal,Nile red,nile_red,1,failed pose control,-6.899,-4.697,-5.602,-6.899,-6.873,-6.860,-6.915,2.218,True,7,0,52.5
+60,8QAA,8QAA,crystal,DPH,dph,1,failed pose control,-5.493,-4.902,-4.334,-5.493,-5.512,-5.491,-5.496,0.610,True,7,0,64.4
+61,8QAB,8QAB,crystal,DPH,dph,1,failed pose control,-9.098,-8.923,-7.394,-9.098,-9.122,-8.978,-9.136,0.213,True,7,0,35.6
+62,8QAC,8QAC,crystal,DPH,dph,1,failed pose control,-6.423,-5.810,-5.896,-6.423,-6.411,-6.419,-6.423,0.613,True,7,0,55.1
+63,8QAD,8QAD,crystal,DPH,dph,1,failed pose control,-8.500,-7.931,-6.868,-8.500,-8.526,-8.450,-8.500,0.595,True,7,0,36.6
+64,8QAE,8QAE,crystal,DPH,dph,1,failed pose control,-9.490,-10.467,-8.507,-9.490,-9.486,-9.463,-9.472,1.004,True,7,0,39.9
+65,8QAF,8QAF,crystal,DPH,dph,1,failed pose control,-7.214,-6.845,-5.532,-7.214,-7.199,-7.204,-7.231,0.386,True,7,0,41.5
+66,8QAG,8QAG,crystal,DPH,dph,1,failed pose control,-9.848,-10.238,-8.451,-9.848,-9.830,-9.848,-9.771,0.467,True,7,0,37.4
+67,8QAH,8QAH,crystal,DPH,dph,1,failed pose control,-6.887,-6.324,-5.343,-6.887,-6.870,-6.887,-6.894,0.570,True,7,0,38.6
+68,8QAI,8QAI,crystal,DPH,dph,1,failed pose control,-7.852,-7.544,-6.304,-7.852,-7.835,-7.857,-7.852,0.313,True,7,0,40.0
+69,8QKD,8QKD,crystal,DPH,dph,1,failed pose control,-9.334,-8.651,-9.047,-9.334,-9.361,-9.334,-9.334,0.710,True,7,0,40.2
+70,9F5A,9F5A,crystal,Anthracene,anthracene,1,failed pose control,-8.215,-8.150,-6.266,-8.215,-8.221,-8.220,-8.223,0.073,True,7,0,13.9
+71,9F5A,9F5A,crystal,DPH,dph,1,failed pose control,-8.996,-9.442,-7.416,-8.996,-9.010,-8.999,-8.996,0.446,True,7,0,43.8
+72,9F5A,9F5A,crystal,Nile red,nile_red,1,failed pose control,-7.815,-6.018,-8.187,-7.815,-7.828,-7.841,-7.815,1.823,True,7,0,45.8
+73,model_CC-Hept-I24K,model_CC-Hept-I24K,model,DPH,dph,1,failed pose control,-7.859,-7.536,-6.344,-7.859,-7.770,-7.813,-7.859,0.323,True,7,0,40.2
+74,model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesol,farnesol,1,failed pose control,-5.714,-4.850,-4.159,-5.714,-5.680,-5.714,-5.714,0.864,True,7,0,71.3
+75,model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1,failed pose control,-6.560,-5.691,-15.253,-6.560,-6.435,-6.595,-6.560,0.904,True,7,0,163.5
+76,model_CC-Hept-I24K,model_CC-Hept-I24K,model,TMA-DPH,tma_dph,1,failed pose control,-8.144,-6.922,-6.019,-8.144,-8.184,-8.144,-8.196,1.274,True,7,0,61.6
+77,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,DPH,dph,1,failed pose control,-8.835,-7.941,-7.207,-8.835,-8.810,-8.835,-8.835,0.894,True,7,0,39.8
+78,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,DPH,dph,1,failed pose control,-9.841,-10.752,-8.866,-9.841,-9.870,-9.847,-9.884,0.911,True,7,0,41.5
+79,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,DPH,dph,1,failed pose control,-8.693,-8.022,-7.344,-8.693,-8.764,-8.705,-8.719,0.742,True,7,0,40.3
+80,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,DPH,dph,1,failed pose control,-9.589,-10.098,-8.360,-9.589,-9.592,-9.589,-9.589,0.509,True,7,0,39.4
+81,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,DPH,dph,1,failed pose control,-9.164,-8.840,-7.674,-9.164,-9.175,-9.194,-9.170,0.354,True,7,0,39.6
+82,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,DPH,dph,1,failed pose control,-10.063,-10.912,-8.935,-10.063,-10.051,-10.048,-10.073,0.864,True,7,0,41.4
+83,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,DPH,dph,1,failed pose control,-8.613,-7.775,-7.353,-8.613,-8.622,-8.591,-8.613,0.847,True,7,0,39.7
+84,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,DPH,dph,1,failed pose control,-10.426,-10.699,-8.760,-10.426,-10.458,-10.426,-10.427,0.273,True,7,0,38.8
+85,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,DPH,dph,1,failed pose control,-8.721,-7.997,-7.242,-8.721,-8.708,-8.721,-8.729,0.732,True,7,0,40.2
+86,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,DPH,dph,1,failed pose control,-9.300,-9.762,-7.905,-9.300,-9.290,-9.301,-9.290,0.472,True,7,0,38.2
+87,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,DPH,dph,1,failed pose control,-10.773,-11.992,-9.535,-10.773,-10.776,-10.773,-10.781,1.219,True,7,0,38.6
+88,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,DPH,dph,1,failed pose control,-9.160,-8.182,-7.426,-9.160,-9.179,-9.168,-9.220,1.038,True,7,0,41.3
+89,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,DPH,dph,1,failed pose control,-9.327,-9.745,-7.897,-9.327,-9.354,-9.324,-9.327,0.421,True,7,0,45.7
+90,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,DPH,dph,1,failed pose control,-10.317,-11.303,-8.942,-10.317,-10.294,-10.317,-10.317,1.009,True,7,0,45.5
+91,model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,DPH,dph,1,failed pose control,-9.286,-8.532,-7.311,-9.286,-9.287,-9.286,-9.286,0.755,True,7,0,43.8
+92,model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Nile red,nile_red,1,failed pose control,-9.051,-6.062,-7.942,-9.051,-9.019,-9.026,-9.081,3.019,True,7,0,53.9
+93,model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,DPH,dph,1,failed pose control,-8.860,-8.725,-7.660,-8.860,-8.890,-8.883,-8.883,0.165,True,7,0,44.9
+94,model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Nile red,nile_red,1,failed pose control,-8.317,-4.397,-8.882,-8.317,-8.295,-8.300,-8.310,3.920,True,7,0,59.5
+95,model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,DPH,dph,1,failed pose control,-9.359,-9.184,-8.290,-9.359,-9.397,-9.372,-9.415,0.231,True,7,0,46.7
+96,model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Nile red,nile_red,1,failed pose control,-9.184,-6.446,-8.928,-9.184,-9.173,-9.185,-9.223,2.777,True,7,0,51.7
+97,model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,DPH,dph,1,failed pose control,-8.119,-7.254,-6.672,-8.119,-8.076,-8.119,-8.116,0.865,True,7,0,42.5
+98,model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Nile red,nile_red,1,failed pose control,-8.397,-5.921,-6.861,-8.397,-8.391,-8.397,-8.397,2.476,True,7,0,54.8
+99,model_sc-CC-5-17,model_sc-CC-5-17,model,DPH,dph,1,failed pose control,-8.971,-8.129,-9.100,-8.971,-8.981,-8.990,-8.977,0.861,True,7,0,42.1
+100,model_sc-CC-5-77,model_sc-CC-5-77,model,DPH,dph,1,failed pose control,-8.970,-8.090,-9.098,-8.970,-8.986,-8.997,-8.970,0.907,True,7,0,41.9
+101,model_sc-CC-6-67,model_sc-CC-6-67,model,DPH,dph,1,failed pose control,-9.747,-10.255,-8.427,-9.747,-9.791,-9.764,-9.824,0.508,True,7,0,42.9
+102,model_sc-CC-6-90,model_sc-CC-6-90,model,DPH,dph,1,failed pose control,-9.829,-10.251,-8.429,-9.829,-9.764,-9.773,-9.829,0.487,True,7,0,43.1
+103,model_sc-CC-7-80,model_sc-CC-7-80,model,DPH,dph,1,failed pose control,-7.664,-7.236,-6.222,-7.664,-7.663,-7.656,-7.678,0.442,True,7,0,45.6
+104,model_sc-CC-7-IV,model_sc-CC-7-IV,model,DPH,dph,1,failed pose control,-7.578,-6.428,-5.851,-7.578,-7.557,-7.546,-7.576,1.150,True,7,0,46.5
+105,model_sc-CC-8-22,model_sc-CC-8-22,model,DPH,dph,1,failed pose control,-6.788,-6.286,-5.925,-6.788,-6.820,-6.788,-6.800,0.534,True,7,0,44.2
+106,model_sc-CC-8-84,model_sc-CC-8-84,model,DPH,dph,1,failed pose control,-6.836,-6.288,-5.955,-6.836,-6.799,-6.803,-6.816,0.548,True,7,0,46.3
+107,model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,DPH,dph,1,failed pose control,-9.423,-10.429,-8.530,-9.423,-9.445,-9.433,-9.423,1.006,True,7,0,45.2
+108,model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,DPH,dph,1,failed pose control,-8.575,-7.655,-6.734,-8.575,-8.561,-8.525,-8.571,0.920,True,7,0,44.6
+109,model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,DPH,dph,1,failed pose control,-8.666,-7.807,-6.683,-8.666,-8.689,-8.634,-8.666,0.882,True,7,0,44.0
+110,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,DPH,dph,1,failed pose control,-7.202,-6.834,-5.556,-7.202,-7.208,-7.174,-7.199,0.374,True,7,0,48.0

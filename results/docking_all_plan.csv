@@ -1,0 +1,111 @@
+n,barrel_id,structure_id,kind,ligand_name,ligand_stem,case_rows
+1,3R4A,3R4A,crystal,DPH,dph,1
+2,3R4A,3R4A,crystal,Prodan,prodan,1
+3,4DZL,4DZL,crystal,Anthracene,anthracene,1
+4,4DZL,4DZL,crystal,DPH,dph,3
+5,4DZL,4DZL,crystal,Nile red,nile_red,1
+6,4DZL,4DZL,crystal,Prodan,prodan,1
+7,4PN8,4PN8,crystal,DPH,dph,1
+8,4PN8,4PN8,crystal,Farnesol,farnesol,1
+9,4PN8,4PN8,crystal,Palmitic acid,palmitic_acid,1
+10,4PN8,4PN8,crystal,Prodan,prodan,1
+11,4PN8,4PN8,crystal,Retinol,retinol,1
+12,4PN8,4PN8,crystal,TMA-DPH,tma_dph,1
+13,4PN8,4PN8,crystal,beta-Carotene,beta_carotene,1
+14,4PN9,4PN9,crystal,Anthracene,anthracene,1
+15,4PN9,4PN9,crystal,DPH,dph,3
+16,4PN9,4PN9,crystal,Farnesol,farnesol,1
+17,4PN9,4PN9,crystal,Nile red,nile_red,1
+18,4PN9,4PN9,crystal,Palmitic acid,palmitic_acid,1
+19,4PN9,4PN9,crystal,Prodan,prodan,1
+20,4PN9,4PN9,crystal,Retinol,retinol,1
+21,4PN9,4PN9,crystal,TMA-DPH,tma_dph,1
+22,4PN9,4PN9,crystal,beta-Carotene,beta_carotene,1
+23,4PNA,4PNA,crystal,DPH,dph,3
+24,4PNA,4PNA,crystal,Farnesol,farnesol,1
+25,4PNA,4PNA,crystal,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1
+26,4PNA,4PNA,crystal,Nile red,nile_red,1
+27,4PNA,4PNA,crystal,Palmitic acid,palmitic_acid,1
+28,4PNA,4PNA,crystal,Prodan,prodan,1
+29,4PNA,4PNA,crystal,Retinol,retinol,1
+30,4PNA,4PNA,crystal,TMA-DPH,tma_dph,1
+31,4PNA,4PNA,crystal,beta-Carotene,beta_carotene,1
+32,4PNB,4PNB,crystal,DPH,dph,2
+33,4PNB,4PNB,crystal,Nile red,nile_red,1
+34,6EIK,6EIK,crystal,DPH,dph,1
+35,6EIK,6EIK,crystal,Farnesol,farnesol,1
+36,6EIK,6EIK,crystal,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1
+37,6EIK,6EIK,crystal,TMA-DPH,tma_dph,1
+38,6G65,6G65,crystal,DPH,dph,1
+39,6G65,6G65,crystal,Nile red,nile_red,1
+40,6G66,6G66,crystal,Anthracene,anthracene,1
+41,6G66,6G66,crystal,Coumarin-7,coumarin_7,1
+42,6G66,6G66,crystal,DPH,dph,1
+43,6G66,6G66,crystal,Methyl orange,methyl_orange,1
+44,6G66,6G66,crystal,Nile red,nile_red,1
+45,6G67,6G67,crystal,DPH,dph,1
+46,7A1T,7A1T,crystal,DPH,dph,1
+47,7BAS,7BAS,crystal,DPH,dph,1
+48,7BAT,7BAT,crystal,DPH,dph,1
+49,7BAU,7BAU,crystal,DPH,dph,1
+50,7NFF,7NFF,crystal,DPH,dph,1
+51,7NFF,7NFF,crystal,Nile red,nile_red,1
+52,7NFG,7NFG,crystal,DPH,dph,1
+53,7NFG,7NFG,crystal,Nile red,nile_red,1
+54,7NFI,7NFI,crystal,DPH,dph,1
+55,7NFI,7NFI,crystal,Nile red,nile_red,1
+56,7NFJ,7NFJ,crystal,DPH,dph,1
+57,7NFJ,7NFJ,crystal,Nile red,nile_red,1
+58,7NFM,7NFM,crystal,DPH,dph,1
+59,7NFM,7NFM,crystal,Nile red,nile_red,1
+60,8QAA,8QAA,crystal,DPH,dph,1
+61,8QAB,8QAB,crystal,DPH,dph,1
+62,8QAC,8QAC,crystal,DPH,dph,1
+63,8QAD,8QAD,crystal,DPH,dph,1
+64,8QAE,8QAE,crystal,DPH,dph,1
+65,8QAF,8QAF,crystal,DPH,dph,1
+66,8QAG,8QAG,crystal,DPH,dph,1
+67,8QAH,8QAH,crystal,DPH,dph,1
+68,8QAI,8QAI,crystal,DPH,dph,1
+69,8QKD,8QKD,crystal,DPH,dph,1
+70,9F5A,9F5A,crystal,Anthracene,anthracene,1
+71,9F5A,9F5A,crystal,DPH,dph,1
+72,9F5A,9F5A,crystal,Nile red,nile_red,1
+73,model_CC-Hept-I24K,model_CC-Hept-I24K,model,DPH,dph,1
+74,model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesol,farnesol,1
+75,model_CC-Hept-I24K,model_CC-Hept-I24K,model,Farnesyl diphosphate (FPP),farnesyl_diphosphate_fpp,1
+76,model_CC-Hept-I24K,model_CC-Hept-I24K,model,TMA-DPH,tma_dph,1
+77,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,DPH,dph,1
+78,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,DPH,dph,1
+79,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,DPH,dph,1
+80,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,DPH,dph,1
+81,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,DPH,dph,1
+82,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,DPH,dph,1
+83,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,DPH,dph,1
+84,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,DPH,dph,1
+85,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,DPH,dph,1
+86,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,DPH,dph,1
+87,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,DPH,dph,1
+88,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,DPH,dph,1
+89,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,DPH,dph,1
+90,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,DPH,dph,1
+91,model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,DPH,dph,1
+92,model_CC-Type2-IaId-I17V-I21Y,model_CC-Type2-IaId-I17V-I21Y,model,Nile red,nile_red,1
+93,model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,DPH,dph,1
+94,model_CC-Type2-LaId-I17H,model_CC-Type2-LaId-I17H,model,Nile red,nile_red,1
+95,model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,DPH,dph,1
+96,model_CC-Type2-LaId-I24Y,model_CC-Type2-LaId-I24Y,model,Nile red,nile_red,1
+97,model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,DPH,dph,1
+98,model_CC-Type2-LaId-L21S-I24Y,model_CC-Type2-LaId-L21S-I24Y,model,Nile red,nile_red,1
+99,model_sc-CC-5-17,model_sc-CC-5-17,model,DPH,dph,1
+100,model_sc-CC-5-77,model_sc-CC-5-77,model,DPH,dph,1
+101,model_sc-CC-6-67,model_sc-CC-6-67,model,DPH,dph,1
+102,model_sc-CC-6-90,model_sc-CC-6-90,model,DPH,dph,1
+103,model_sc-CC-7-80,model_sc-CC-7-80,model,DPH,dph,1
+104,model_sc-CC-7-IV,model_sc-CC-7-IV,model,DPH,dph,1
+105,model_sc-CC-8-22,model_sc-CC-8-22,model,DPH,dph,1
+106,model_sc-CC-8-84,model_sc-CC-8-84,model,DPH,dph,1
+107,model_sc-apCC-6-ALLA-lit-loops,model_sc-apCC-6-ALLA-lit-loops,model,DPH,dph,1
+108,model_sc-apCC-6-MIIA-inpainting,model_sc-apCC-6-MIIA-inpainting,model,DPH,dph,1
+109,model_sc-apCC-6-SIIA-inpainting,model_sc-apCC-6-SIIA-inpainting,model,DPH,dph,1
+110,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,DPH,dph,1

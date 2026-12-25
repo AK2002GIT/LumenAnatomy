@@ -1,0 +1,45 @@
+barrel_id,kind,structure_id,lumen_radius_A,dph_quantitative_rows,flags
+8QAC,crystal,8QAC,0.362,1,
+8QAA,crystal,8QAA,0.418,1,
+7A1T,crystal,7A1T,0.431,1,"more than one crystal: 7A1T,7BIM; collapsed crystal"
+7BAS,crystal,7BAS,1.242,1,
+4PN8,crystal,4PN8,1.368,1,
+7BAU,crystal,7BAU,1.590,1,
+8QAG,crystal,8QAG,1.831,1,
+7BAT,crystal,7BAT,1.994,1,"crystal 7BAW: 1 difference(s) Q26K; more than one crystal: 7BAT,7BAW"
+8QAB,crystal,8QAB,2.171,1,
+8QAE,crystal,8QAE,2.252,1,crystal 8QAE: partial: the crystal holds part of the chain [the source paper's own PDB code for this barrel]
+8QAD,crystal,8QAD,2.282,1,crystal 8QAD: partial: the crystal holds part of the chain
+4PN9,crystal,4PN9,2.300,3,"more than one crystal: 4PN9,6EIZ"
+4PNB,crystal,4PNB,2.341,1,
+9F5A,crystal,9F5A,2.413,1,
+4PNA,crystal,4PNA,2.634,2,
+8QAI,crystal,8QAI,2.743,1,
+6G66,crystal,6G66,3.052,1,
+8QAH,crystal,8QAH,4.107,1,
+6G67,crystal,6G67,4.324,1,
+8QAF,crystal,8QAF,4.771,1,crystal 8QAF: partial: the crystal holds part of the chain [the source paper's own PDB code for this barrel]
+model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,model,model_CC-Type2-EEKK-MgIaIdAe-4-MIIA,1.833,1,"template has 6 helices, barrel wants 5"
+model_sc-CC-6-67,model,model_sc-CC-6-67,1.835,1,
+model_sc-CC-6-90,model,model_sc-CC-6-90,1.835,1,
+model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,model,model_CC-Type2-EEKK-AgLaLdAe-4-ALLA,2.012,1,
+model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,model,model_CC-Type2-EEKK-GgIaLdAe-2-GgLaIdAe-2-G-IL-2-LI-2A,2.012,1,
+model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,model,model_CC-Type2-EEKK-MgLaLdAe-4-MLLA,2.012,1,
+model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,model,model_CC-Type2-EEKK-MgLaIdAe-4-MLIA,2.013,1,
+model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,model,model_CC-Type2-EEKK-SgLaIdAe-4-SLIA,2.013,1,"template has 6 helices, barrel wants 4"
+model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,model,model_CC-Type2-EEKK-GgLaLdAe-4-GLLA,2.014,1,
+model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,model,model_CC-Type2-EEKK-LgLaLdAe-4-LLLA,2.014,1,
+model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,model,model_CC-Type2-EEKK-SgLaLdAe-4-SLLA,2.014,1,"template has 6 helices, barrel wants 5"
+model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,model,model_CC-Type2-EEKK-GgLaIdAe-2-GgIaLdAe-2-G-LI-2-IL-2A,2.026,1,"template has 6 helices, barrel wants 7"
+model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,model,model_CC-Type2-EEKK-GgIaIdAe-4-GIIA,2.091,1,
+model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,model,model_CC-Type2-EEKK-SgIaIdAe-4-SIIA,2.123,1,
+model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,model,model_CC-Type2-EEKK-LgIaIdAe-4-LIIA,2.208,1,
+model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,model,model_CC-Type2-EEKK-AgIaIdAe-4-AIIA,2.235,1,
+model_sc-apCC-6-ALLA-lit-loops,model,model_sc-apCC-6-ALLA-lit-loops,2.248,1,
+model_sc-apCC-6-SIIA-inpainting,model,model_sc-apCC-6-SIIA-inpainting,2.610,1,
+model_sc-apCC-6-MIIA-inpainting,model,model_sc-apCC-6-MIIA-inpainting,2.647,1,
+model_sc-CC-7-80,model,model_sc-CC-7-80,2.742,1,
+model_sc-CC-7-IV,model,model_sc-CC-7-IV,3.169,1,
+model_sc-CC-8-22,model,model_sc-CC-8-22,4.107,1,
+model_sc-CC-8-84,model,model_sc-CC-8-84,4.107,1,
+model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,model,model_sc-apCC-8-G-IL-2-LI-2A-master-mpnn-2,4.771,1,the printed mass disagrees with the printed sequence

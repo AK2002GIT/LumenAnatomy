@@ -1,0 +1,22 @@
+structure_id,barrel_id,chain,resnum,residue_now,burton_candidate,level1_available_dph,level1_available_farnesol,level1_r_hole_after_A,level2_n_rotamers,level2_n_placeable,level2_placeable,level2_tip_radius_min_A,level2_tip_radius_max_A,level3_heptad,level3_volume_change_A3,level3_removes_beta_branching,level3_verdict,library_step
+4PNA,4PNA,A,18,ILE,CYS,yes,yes,4.5267,3,1,yes,4.7655,4.7655,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,B,18,ILE,CYS,yes,yes,4.5267,3,0,no,,,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,C,18,ILE,CYS,yes,yes,4.5267,3,0,no,,,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,D,18,ILE,CYS,yes,yes,4.5267,3,1,yes,4.6543,4.6543,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,E,18,ILE,CYS,yes,yes,4.5257,3,0,no,,,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,F,18,ILE,CYS,yes,yes,4.5257,3,1,yes,4.8180,4.8180,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,G,18,ILE,CYS,yes,yes,4.5267,3,1,yes,4.5892,4.5892,d,-22.5165,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,A,22,LEU,HIS,no,no,2.0646,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,B,22,LEU,HIS,no,no,2.0636,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,C,22,LEU,HIS,no,no,2.0636,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,D,22,LEU,HIS,no,no,2.0666,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,E,22,LEU,HIS,no,no,2.0646,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,F,22,LEU,HIS,no,no,2.0636,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,G,22,LEU,HIS,no,no,2.0646,36,0,no,,,a,11.8030,False,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,A,25,ILE,GLU,no,no,2.6265,54,0,no,,,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,B,25,ILE,GLU,no,no,2.6495,54,0,no,,,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,C,25,ILE,GLU,no,no,2.6505,54,0,no,,,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,D,25,ILE,GLU,no,no,2.6595,54,4,yes,1.4284,2.8379,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,E,25,ILE,GLU,no,no,2.6495,54,0,no,,,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,F,25,ILE,GLU,no,no,2.6495,54,5,yes,1.3874,3.2753,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718
+4PNA,4PNA,G,25,ILE,GLU,no,no,2.6505,54,0,no,,,d,0.9118,True,none: gives level 3 no threshold,step1_bbdep2010_ExtendedOpt1-5_id196875718

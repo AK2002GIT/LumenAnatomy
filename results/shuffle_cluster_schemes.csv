@@ -1,0 +1,13 @@
+scheme,predictor,n_perm,rows_kept_median,mean,lo,hi,undefined,verdict,note
+whole_ligand,DOCK,1000,20,0.106439,-0.438912,0.587503,0,measurement only,median 20 of 73 rows defined
+whole_ligand,P1_V,1000,20,0.127208,-0.430559,0.628357,0,measurement only,median 20 of 73 rows defined
+whole_ligand,GEOM,1000,73,0.026751,-0.143796,0.216874,0,measurement only,order kept inside each ligand block
+whole_ligand,HYDRO,1000,73,0.084222,-0.069224,0.261758,0,measurement only,
+whole_ligand,P0_L,1000,73,-0.019618,-0.370574,0.341076,0,measurement only,
+whole_ligand,P0_B,1000,73,0.045395,0.045395,0.045395,0,measurement only,cannot change
+whole_barrel,DOCK,1000,46,0.004951,-0.305394,0.296988,0,measurement only,median 46 of 73 rows defined
+whole_barrel,P1_V,1000,46,0.014776,-0.296715,0.317790,0,measurement only,median 46 of 73 rows defined
+whole_barrel,GEOM,1000,73,0.156522,-0.120771,0.408499,0,measurement only,
+whole_barrel,HYDRO,1000,73,0.079854,-0.210030,0.348913,0,measurement only,
+whole_barrel,P0_L,1000,73,0.226327,0.226327,0.226327,0,measurement only,cannot change
+whole_barrel,P0_B,1000,73,0.000201,-0.277375,0.263170,0,measurement only,

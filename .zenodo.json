@@ -1,0 +1,20 @@
+{
+  "title": "Lumen anatomy: code and data for small-molecule outcomes in de novo designed alpha-helical barrels",
+  "upload_type": "software",
+  "description": "Curated barrel-ligand cases, stored result tables and analysis scripts for a comparison of lumen geometry and a docking score in de novo designed alpha-helical barrels. Code under MIT; data and result tables under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Balasundar, Anishkiran",
+      "orcid": "0009-0007-7056-5356"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "access_right": "open",
+  "keywords": [
+    "de novo protein design",
+    "alpha-helical barrels",
+    "molecular docking",
+    "lumen geometry"
+  ]
+}

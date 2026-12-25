@@ -1,0 +1,21 @@
+item,value,detail
+test,", the ligand-class comparison","sixteen new Astex pockets, site class held constant, only the ligand varies"
+rule_applied,": Outcome A 10 and 3, Outcome B 5, gate 6, not-found 201",all fixed before any number of this test existed
+gate,PASS,"the stratification worked: the median torsion counts differ by 8.0, at or above the 6 the gate requires. The test may run. The sixteen are docked at DEEPCTRL's settings in section 5 and outcomes A, B and C are applied in section 6."
+median_torsions_H,10.0,"primary measure, the BRANCH count of the Meeko PDBQT"
+median_torsions_L,2.0,"primary measure, the BRANCH count of the Meeko PDBQT"
+group_H_entries,1HVY 1HWI 1KZK 1R1H 1R55 1R58 1UML 1VCJ,1HVY:D16:9 1HWI:115:10 1KZK:JE2:12 1R1H:BIR:10 1R55:097:10 1R58:AO5:10 1UML:FR4:11 1VCJ:IBA:10
+group_L_entries,1HQ2 1HWW 1LRH 1N1M 1P2Y 1SQN 1W1P 1YV3,1HQ2:PH2:2 1HWW:SWA:3 1LRH:NLA:2 1N1M:A3M:3 1P2Y:NCT:1 1SQN:NDR:1 1W1P:GIO:0 1YV3:BIT:2
+Q1_group_H,1HVY_D16:64 1HWI_115:1 1KZK_JE2:1 1R1H_BIR:1 1R55_097:2 1R58_AO5:2 1UML_FR4:1 1VCJ_IBA:1,primary run of each case; a true pose never found counts as 201
+Q1_group_L,1HQ2_PH2:1 1HWW_SWA:1 1LRH_NLA:1 1N1M_A3M:3 1P2Y_NCT:201 1SQN_NDR:1 1W1P_GIO:1 1YV3_BIT:1,primary run of each case; a true pose never found counts as 201
+median_Q1_H,1.0,primary statistic
+median_Q1_L,1.0,primary statistic
+median_Q1_H_minus_L,0.0,the primary statistic
+reading,Outcome B,"NO LIGAND-CLASS EFFECT. Median Q1 in GROUP H is 1.0 and median Q1 in GROUP L is 1.0, both at or below the 5 (f) fixed. The nine-case pattern was a coincidence of nine cases. The ligand-class statement is WITHDRAWN IN FULL from the paper, and the Discussion says it was generated, tested and refuted."
+site_class_claim,DROPPED IN FULL,", under every outcome. 6S2M rank 43 against the 6EIZ barrel's rank 31; 6S2M's 43 appears beside the barrel's 31 everywhere"
+discovery_set_used_as_test_data,NO,. The nine DEEPCTRL ranks state the hypothesis and may never test it
+label_in_force,"Inconclusive, test not sensitive",unchanged by this test under all three outcomes
+pocket_control_pass_rule,untouched,POCKETCTRL FAIL stands
+deep_list_reading,untouched,Outcome 2 stands
+role,"pipeline control, not a barrel result",every number of this test
+posthoc,post hoc,

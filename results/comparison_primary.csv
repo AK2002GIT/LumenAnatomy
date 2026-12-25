@@ -1,0 +1,13 @@
+set,quantity,value,lig_lo,lig_hi,bar_lo,bar_hi,wider,label
+"primary, 73 quantitative rows",DOCK,0.046237,-0.637678,0.257341,-0.238607,0.359565,whole-ligand,
+"primary, 73 quantitative rows",P1_V,0.214535,-0.378326,0.395550,-0.052995,0.484578,whole-ligand,
+"primary, 73 quantitative rows",GEOM,0.217585,0.008160,0.764952,-0.156357,0.476687,whole-ligand,
+"primary, 73 quantitative rows",HYDRO,0.176889,0.014561,0.781845,-0.161711,0.435910,whole-ligand,
+"primary, 73 quantitative rows",P0_L,0.226327,-0.083241,0.591822,-0.022063,0.413176,whole-ligand,
+"primary, 73 quantitative rows",P0_B,0.045395,-0.089678,0.480062,-0.312011,0.351362,whole-barrel,
+"primary, 73 quantitative rows",P2_minus_P1,0.171348,-0.196034,1.222588,-0.353304,0.548099,whole-ligand,Inconclusive
+"primary, 73 quantitative rows",P2_minus_P0_L,-0.008742,-0.290626,0.466779,-0.416725,0.402721,whole-barrel,
+"primary, 73 quantitative rows",P2_minus_P0_B,0.172190,0.004759,0.475479,-0.021220,0.355379,whole-ligand,
+"primary, 73 quantitative rows",P2_minus_P1_V,0.003050,-0.296727,0.982511,-0.430402,0.339128,whole-ligand,
+"primary, 73 quantitative rows",P2_minus_P3,0.040696,-0.300605,0.141949,-0.207687,0.235912,whole-barrel,
+"primary, 73 quantitative rows",P3_minus_P1,0.130652,-0.201202,1.249630,-0.412304,0.553331,whole-ligand,

@@ -1,0 +1,3 @@
+set,statistic,value,label_from_numbers,label_in_force
+"primary, 73 quantitative rows",P2_minus_P1,0.171348,Inconclusive,"Inconclusive, test not sensitive"
+"secondary, 114 cases, 0/1 outcome",P2_minus_P1,0.093820,Inconclusive,"Inconclusive, test not sensitive"

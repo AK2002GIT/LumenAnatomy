@@ -1,0 +1,258 @@
+structure_id,file,md5,md5_matches_B1,label_asym_id,component,entity_id,entity_type,description,n_heavy_atoms,elements,is_polymer,is_water,is_monatomic,is_listed_additive,additive_name,candidate_guest,excluded_because
+3R4A,data\structures\pdb_raw\3R4A-assembly1.cif.gz,27d6d296ae751a32937185a0b74f393f,True,E,HOH,2,water,water,1,O,False,True,True,False,,False,water
+3R4A,data\structures\pdb_raw\3R4A-assembly1.cif.gz,27d6d296ae751a32937185a0b74f393f,True,F,HOH,2,water,water,1,O,False,True,True,False,,False,water
+3R4A,data\structures\pdb_raw\3R4A-assembly1.cif.gz,27d6d296ae751a32937185a0b74f393f,True,G,HOH,2,water,water,1,O,False,True,True,False,,False,water
+3R4A,data\structures\pdb_raw\3R4A-assembly1.cif.gz,27d6d296ae751a32937185a0b74f393f,True,H,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4DZL,data\structures\pdb_raw\4DZL-assembly1.cif.gz,2219cb554686b0163a16908934737c45,True,M,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4DZL,data\structures\pdb_raw\4DZL-assembly1.cif.gz,2219cb554686b0163a16908934737c45,True,O,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4DZL,data\structures\pdb_raw\4DZL-assembly1.cif.gz,2219cb554686b0163a16908934737c45,True,P,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN8,data\structures\pdb_raw\4PN8-assembly1.cif.gz,75faaf06aca5c6732eb0d064392393cf,True,K,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN8,data\structures\pdb_raw\4PN8-assembly1.cif.gz,75faaf06aca5c6732eb0d064392393cf,True,L,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN8,data\structures\pdb_raw\4PN8-assembly1.cif.gz,75faaf06aca5c6732eb0d064392393cf,True,M,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN8,data\structures\pdb_raw\4PN8-assembly1.cif.gz,75faaf06aca5c6732eb0d064392393cf,True,N,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN8,data\structures\pdb_raw\4PN8-assembly1.cif.gz,75faaf06aca5c6732eb0d064392393cf,True,O,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,G,EPE,2,non-polymer,4-(2-HYDROXYETHYL)-1-PIPERAZINE ETHANESULFONIC ACID,15,C N O S,False,False,False,True,hepes,False,crystallisation additive on the fixed list
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,H,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,I,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,J,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,K,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PN9,data\structures\pdb_raw\4PN9-assembly1.cif.gz,9bbc201e06731e2d13a8b3809db5aa91,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,H,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,I,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,J,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,K,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,N,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,O,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,P,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,Q,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNA,data\structures\pdb_raw\4PNA-assembly1.cif.gz,aa53208426ed44aa9f4db28064a6b212,True,R,HOH,3,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,E,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,E-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,E-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,F-6,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,F-7,HOH,2,water,water,1,O,False,True,True,False,,False,water
+4PNB,data\structures\pdb_raw\4PNB-assembly1.cif.gz,0b3f2c6401ffddfda5e5fbb1e23ba64c,True,F-8,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,H,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,I,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,J,FMT,3,non-polymer,FORMIC ACID,3,C O,False,False,False,True,formic acid,False,crystallisation additive on the fixed list
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,K,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,L,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,M,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,N,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,O,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,P,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,Q,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,R,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIK,data\structures\pdb_raw\6EIK-assembly1.cif.gz,c5d8271a24763b6443be9f9870bb57f6,True,S,HOH,4,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,G,FOF,2,non-polymer,"(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol",16,C O,False,False,False,False,,True,
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,H,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,I,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,J,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,K,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6EIZ,data\structures\pdb_raw\6EIZ-assembly1.cif.gz,cc0fb28a9ea4906a9f45bf5bddbe1ca4,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,M,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,M-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,N,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,N-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,O,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G65,data\structures\pdb_raw\6G65-assembly1.cif.gz,17c7a54f3f82e90cd249c724db5cd5ee,True,O-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,H,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,I,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,J,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,K,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,N,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,O,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G66,data\structures\pdb_raw\6G66-assembly1.cif.gz,6b8303430124905fbb4442044c2f5098,True,P,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,C,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,C-2,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,C-3,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,C-4,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,D,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,D-2,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,D-3,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,D-4,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,E,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,E-2,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,E-3,HOH,3,water,water,1,O,False,True,True,False,,False,water
+6G67,data\structures\pdb_raw\6G67-assembly1.cif.gz,fdee0a7e416d7c0ea274f91dee7b3762,True,E-4,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,G,ACT,2,non-polymer,ACETATE ION,4,C O,False,False,False,True,acetate ion,False,crystallisation additive on the fixed list
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,H,ACT,2,non-polymer,ACETATE ION,4,C O,False,False,False,True,acetate ion,False,crystallisation additive on the fixed list
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,I,ACT,2,non-polymer,ACETATE ION,4,C O,False,False,False,True,acetate ion,False,crystallisation additive on the fixed list
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,J,CD,3,non-polymer,CADMIUM ION,1,CD,False,False,True,False,,False,monatomic ion
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,K,GOL,4,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,L,ACT,2,non-polymer,ACETATE ION,4,C O,False,False,False,True,acetate ion,False,crystallisation additive on the fixed list
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,M,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,N,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,O,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,P,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,Q,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7A1T,data\structures\pdb_raw\7A1T-assembly1.cif.gz,0bd7b4d85fa60aab2d457463c9fce6c8,True,R,HOH,5,water,water,1,O,False,True,True,False,,False,water
+7BAS,data\structures\pdb_raw\7BAS-assembly1.cif.gz,36162e18f306c0a1122dec13db486fea,True,F,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAS,data\structures\pdb_raw\7BAS-assembly1.cif.gz,36162e18f306c0a1122dec13db486fea,True,G,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAS,data\structures\pdb_raw\7BAS-assembly1.cif.gz,36162e18f306c0a1122dec13db486fea,True,H,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAS,data\structures\pdb_raw\7BAS-assembly1.cif.gz,36162e18f306c0a1122dec13db486fea,True,I,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAS,data\structures\pdb_raw\7BAS-assembly1.cif.gz,36162e18f306c0a1122dec13db486fea,True,J,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,D,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,D-2,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,E,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,E-2,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,F,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,F-2,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,G,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,G-2,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,H,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,H-2,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,I,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAT,data\structures\pdb_raw\7BAT-assembly1.cif.gz,69e5914f5528c9f9721f54b2a228b0b0,True,I-2,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7BAU,data\structures\pdb_raw\7BAU-assembly1.cif.gz,25d4478448eb1d0f03d3c84b711892a9,True,K,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAU,data\structures\pdb_raw\7BAU-assembly1.cif.gz,25d4478448eb1d0f03d3c84b711892a9,True,L,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAU,data\structures\pdb_raw\7BAU-assembly1.cif.gz,25d4478448eb1d0f03d3c84b711892a9,True,M,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAU,data\structures\pdb_raw\7BAU-assembly1.cif.gz,25d4478448eb1d0f03d3c84b711892a9,True,N,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAU,data\structures\pdb_raw\7BAU-assembly1.cif.gz,25d4478448eb1d0f03d3c84b711892a9,True,O,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,H,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,I,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,J,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,K,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,L,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,M,POL,2,non-polymer,N-PROPANOL,4,C O,False,False,False,False,,True,
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,N,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,O,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,P,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,Q,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,R,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BAW,data\structures\pdb_raw\7BAW-assembly1.cif.gz,e38a2efb9101c67b97420eb16037fea4,True,S,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,EC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,FC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,GC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,HC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,IC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,JC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,KA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,KC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,LA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,LC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,MA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,MC,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,NA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,OA,IPA,3,non-polymer,ISOPROPYL ALCOHOL,4,C O,False,False,False,True,isopropyl alcohol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,PA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,QA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,RA,IPA,3,non-polymer,ISOPROPYL ALCOHOL,4,C O,False,False,False,True,isopropyl alcohol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,SA,IPA,3,non-polymer,ISOPROPYL ALCOHOL,4,C O,False,False,False,True,isopropyl alcohol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,TA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,UA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7BIM,data\structures\pdb_raw\7BIM-assembly1.cif.gz,afc6676b81ca0ffd79bc4f7a29a6eafb,True,VA,GOL,2,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,C,TRS,2,non-polymer,"2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL",8,C N O,False,False,False,True,tris buffer,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,C-2,TRS,2,non-polymer,"2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL",8,C N O,False,False,False,True,tris buffer,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,C-3,TRS,2,non-polymer,"2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL",8,C N O,False,False,False,True,tris buffer,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,C-4,TRS,2,non-polymer,"2-AMINO-2-HYDROXYMETHYL-PROPANE-1,3-DIOL",8,C N O,False,False,False,True,tris buffer,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,D,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,D-2,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,D-3,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,D-4,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,E,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,E-2,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,E-3,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,E-4,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,F,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,F-2,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,F-3,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,F-4,GOL,3,non-polymer,GLYCEROL,6,C O,False,False,False,True,glycerol,False,crystallisation additive on the fixed list
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,G,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,G-2,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,G-3,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,G-4,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,H,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,H-2,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,H-3,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFF,data\structures\pdb_raw\7NFF-assembly1.cif.gz,00c3e4d3427b4fb227dfc533bef6e757,True,H-4,HOH,4,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,G,MRD,2,non-polymer,"(4R)-2-METHYLPENTANE-2,4-DIOL",8,C O,False,False,False,True,"(4r)-2-methyl-2,4-pentanediol",False,crystallisation additive on the fixed list
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,H,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,I,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,J,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,K,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFG,data\structures\pdb_raw\7NFG-assembly1.cif.gz,a303d025278f3dfacad4f44f7a433856,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,C,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,C-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,C-3,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,C-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,D,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,D-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,D-3,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFI,data\structures\pdb_raw\7NFI-assembly1.cif.gz,d150beadde7703c2a4af5aeb42fdbbe7,True,D-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,H,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,I,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,J,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,K,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,L,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,M,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFJ,data\structures\pdb_raw\7NFJ-assembly1.cif.gz,bcb2df85dfbc04c30f32166e55c66b4f,True,N,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,Q,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,R,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,S,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,T,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,U,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,V,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,W,HOH,2,water,water,1,O,False,True,True,False,,False,water
+7NFM,data\structures\pdb_raw\7NFM-assembly1.cif.gz,6c9fd8d30da4080c44f99268ffe18415,True,X,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,G,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,H,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,I,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,J,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,K,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAA,data\structures\pdb_raw\8QAA-assembly1.cif.gz,9cdd588673061dde1ea7dbd6672cfc7c,True,L,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,G,P8R,2,non-polymer,1-methoxy-2-[2-[2-[2-[2-[2-[2-[2-[2-[2-(2-methoxyethoxy)ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethane,36,C O,False,False,False,False,,True,
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,H,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,I,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,J,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,K,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,L,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAB,data\structures\pdb_raw\8QAB-assembly1.cif.gz,59d25303131e4788b9f6a67606dc5b6b,True,M,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,BA,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,Q,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,T,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,U,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,V,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,W,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,X,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAC,data\structures\pdb_raw\8QAC-assembly1.cif.gz,faaa5ccf3d3a41bad1ac1ab578fa874c,True,Z,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAD,data\structures\pdb_raw\8QAD-assembly1.cif.gz,3a545ab73dafb5c402bf0a57a4c252ca,True,B,12P,2,non-polymer,DODECAETHYLENE GLYCOL,17,C O,False,False,False,True,dodecaethylene glycol,False,crystallisation additive on the fixed list
+8QAD,data\structures\pdb_raw\8QAD-assembly1.cif.gz,3a545ab73dafb5c402bf0a57a4c252ca,True,C,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAE,data\structures\pdb_raw\8QAE-assembly1.cif.gz,d2c44a7581ce629564b38ad4f5f4d8e6,True,C,P5R,2,non-polymer,2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-[2-(2-hydroxyethyloxy)ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethanol,31,C O,False,False,False,False,,True,
+8QAE,data\structures\pdb_raw\8QAE-assembly1.cif.gz,d2c44a7581ce629564b38ad4f5f4d8e6,True,E,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QAF,data\structures\pdb_raw\8QAF-assembly1.cif.gz,d647095b075eba2fea19ddd3c79a294e,True,B,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAF,data\structures\pdb_raw\8QAF-assembly1.cif.gz,d647095b075eba2fea19ddd3c79a294e,True,B-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAF,data\structures\pdb_raw\8QAF-assembly1.cif.gz,d647095b075eba2fea19ddd3c79a294e,True,B-3,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAF,data\structures\pdb_raw\8QAF-assembly1.cif.gz,d647095b075eba2fea19ddd3c79a294e,True,B-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAG,data\structures\pdb_raw\8QAG-assembly1.cif.gz,8ff1f0a1487c9b9af73e23514565a511,True,C,PEG,2,non-polymer,DI(HYDROXYETHYL)ETHER,7,C O,False,False,False,True,di(hydroxyethyl)ether,False,crystallisation additive on the fixed list
+8QAG,data\structures\pdb_raw\8QAG-assembly1.cif.gz,8ff1f0a1487c9b9af73e23514565a511,True,D,PG4,3,non-polymer,TETRAETHYLENE GLYCOL,13,C O,False,False,False,True,tetraethylene glycol,False,crystallisation additive on the fixed list
+8QAG,data\structures\pdb_raw\8QAG-assembly1.cif.gz,8ff1f0a1487c9b9af73e23514565a511,True,F,HOH,4,water,water,1,O,False,True,True,False,,False,water
+8QAH,data\structures\pdb_raw\8QAH-assembly1.cif.gz,8d50f3f5b24d4186e2fe8c378270b8ad,True,C,HOH,2,water,water,1,O,False,True,True,False,,False,water
+8QAI,data\structures\pdb_raw\8QAI-assembly1.cif.gz,7d8e03361202a4510147e788d640d19f,True,C,PEG,2,non-polymer,DI(HYDROXYETHYL)ETHER,7,C O,False,False,False,True,di(hydroxyethyl)ether,False,crystallisation additive on the fixed list
+8QAI,data\structures\pdb_raw\8QAI-assembly1.cif.gz,7d8e03361202a4510147e788d640d19f,True,D,HOH,3,water,water,1,O,False,True,True,False,,False,water
+8QKD,data\structures\pdb_raw\8QKD-assembly1.cif.gz,6d06045b88c8779f5d502b80a2a67afd,True,B,PEG,2,non-polymer,DI(HYDROXYETHYL)ETHER,7,C O,False,False,False,True,di(hydroxyethyl)ether,False,crystallisation additive on the fixed list
+8QKD,data\structures\pdb_raw\8QKD-assembly1.cif.gz,6d06045b88c8779f5d502b80a2a67afd,True,C,PEG,2,non-polymer,DI(HYDROXYETHYL)ETHER,7,C O,False,False,False,True,di(hydroxyethyl)ether,False,crystallisation additive on the fixed list
+8QKD,data\structures\pdb_raw\8QKD-assembly1.cif.gz,6d06045b88c8779f5d502b80a2a67afd,True,D,HOH,3,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-3,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-5,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-6,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-7,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,C-8,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-2,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-3,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-4,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-5,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-6,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-7,HOH,2,water,water,1,O,False,True,True,False,,False,water
+9F5A,data\structures\pdb_raw\9F5A-assembly1.cif.gz,21e3d8d69cb5945d94792515868d5916,True,D-8,HOH,2,water,water,1,O,False,True,True,False,,False,water

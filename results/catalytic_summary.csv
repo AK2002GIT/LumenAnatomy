@@ -1,0 +1,6 @@
+item,level,what,n,detail
+20,2,side-chain rotamer compatibility,16071,"evaluable 15411, with a placeable rotamer 9120, NOT EVALUABLE 660, cutoff proof on 428 pairs"
+21,3,barrel architecture preservation,16071,"a 6798, d 4015, NOT EVALUABLE 5258; volume-reducing 7325; removes beta-branching 8060; volume precision 0.0355 A^3"
+22,4,rotamer-tip hydrogen-bond support,16071, supported 126 of 9120 pairs with a placeable rotamer;'s alpha-carbon-ball criterion supported 13782 of 16071
+24,6,substrate position against the catalytic group,192852,substrate can occupy the station in 50534; side chain narrower at 61308; contact at 33390; NOT APPLICABLE 383 (stored) and 468; calibration rows 319
+23,5,predicted pKa,,"NOT RUN IN THIS SCRIPT. pka_prediction carries it alone, with smoke run at its top (h, k 8)."

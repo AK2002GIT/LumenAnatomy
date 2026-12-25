@@ -1,0 +1,11 @@
+quantity,value
+pairs,110
+runs,770
+runs_with_a_score,770
+repeat_identical_pairs,110
+repeat_max_abs_difference_kcal_mol,0.000
+vina_family_range_median_kcal_mol,0.847
+vina_family_range_max_kcal_mol,8.288
+k1_crossdock_reproduced,True
+top_pose_wholly_in_box_runs,746 of 770
+runs_with_an_error,0

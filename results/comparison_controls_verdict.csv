@@ -1,0 +1,6 @@
+item,result
+section 1 code checks,PASS
+WALLCTRL,PASS
+section 3 analysis table,PASS
+SHUFFLECTRL,PASS
+may proceed to primary_comparison,yes

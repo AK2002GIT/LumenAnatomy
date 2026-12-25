@@ -1,0 +1,4 @@
+reading,n,value,note
+spearman_zrange_vs_lumen_radius,110,0.098358,no pass rule i 1
+median_lumen_radius_wandering,15,2.357000,range -0.032 to 3.526
+median_lumen_radius_other,95,2.142000,range -0.032 to 4.771

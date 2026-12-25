@@ -1,0 +1,16 @@
+item,value,detail
+pass_rule_applied,", boundary 1.0 kcal/mol",fixed before any DEEPCTRL number existed
+settings_changed,"num_modes 9->200, energy_range 3->10","output settings only; receptor, ligand, box, seeds, exhaustiveness and RMSD code unchanged"
+Q1_first_rank_within_2A,31,of 200 poses returned
+Q2_gap_to_first_within_kcal,0.466,top pose minus that pose
+Q3_relaxed_crystal_score,-6.163,gap to top pose 0.397 kcal/mol
+top_score_kcal_mol,-6.560,deepened primary run
+rmsd_top_A,9.763,deepened primary run
+best_rmsd_any_pose_A,1.401,deepened primary run
+nine_mode_run_REDOCK,"9 poses, -6.621, 9.730 A, Q1 none, best 7.539 A",kept and reported in full
+deep_list_reading,Outcome 2,"DEGENERACY AND NOT BLINDNESS. The crystal site is in the list, at rank 31 of 200, and the scoring function puts it only 0.466 kcal/mol behind the top pose, which is under the 1.0 kcal/mol this pipeline can resolve. The lumen produces a set of poses the scoring function cannot separate, with the true pose inside that set. The mechanism statement becomes that conventional scoring functions do not FAIL TO SEE this site, they FAIL TO RANK it against its own neighbours. This agrees with the PMF, whose lowest point sits at the crystal site."
+label_in_force,"Inconclusive, test not sensitive",unchanged by DEEPCTRL
+pocket_control_pass_rule,untouched,POCKETCTRL FAIL stands
+guest_reading,untouched, Outcome 3 stands
+role,"pipeline control, not a barrel result",every DEEPCTRL number
+posthoc,post hoc,

@@ -1,0 +1,13 @@
+ligand_name,smiles_used,changes,formal_charge,heavy_atoms,MW_P0L,shapes_used,mmff_not_converged,ez_wrong,kept_10kcal,kept_5kcal,r_lig_A,r_lig_5kcal_A,r_lig_lowestE_A,r_lig_first200_A,first200_diff_A,r_lig_seed2_A,seed2_diff_A,r_lig_withH_A,length_along_axis_A,repeat_identical,sdf_file,r_lig_pooled_A
+DPH,C(=C\C=C\c1ccccc1)/C=C/c1ccccc1,E/Z set,0,18,232.326,300,0,0,300,300,3.175,3.175,3.177,3.175,0.000,3.086,-0.089,3.362,17.81,True,data/ligands/dph.sdf,3.086
+Prodan,CCC(=O)c1ccc2cc(N(C)C)ccc2c1,none,0,17,227.307,300,0,0,300,300,3.528,3.528,3.528,3.528,0.000,3.528,-0.000,3.705,14.22,True,data/ligands/prodan.sdf,3.528
+TMA-DPH,C[N+](C)(C)c1ccc(/C=C/C=C/C=C/c2ccccc2)cc1,counter-ion removed: Cc1ccc(S(=O)(=O)[O-])cc1,1,22,290.430,300,0,0,300,300,3.397,3.397,3.414,3.397,0.000,3.283,-0.114,3.479,20.07,True,data/ligands/tma_dph.sdf,3.283
+Palmitic acid,CCCCCCCCCCCCCCCC(=O)O,none,0,18,256.430,300,0,0,297,208,2.849,2.849,3.125,2.849,0.000,2.742,-0.108,2.985,21.46,True,data/ligands/palmitic_acid.sdf,2.742
+Retinol,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/CO)C(C)(C)CCC1,none,0,21,286.459,300,0,2,298,298,4.216,4.216,4.298,4.246,0.030,4.246,+0.030,4.266,17.37,True,data/ligands/retinol.sdf,4.216
+Farnesol,CC(C)=CCC/C(C)=C/CC/C(C)=C/CO,none,0,16,222.372,300,0,0,300,300,3.235,3.235,4.439,3.235,0.000,3.235,-0.000,3.303,17.58,True,data/ligands/farnesol.sdf,3.235
+beta-Carotene,CC1=C(/C=C/C(C)=C/C=C/C(C)=C/C=C/C=C(C)/C=C/C=C(C)/C=C/C2=C(C)CCCC2(C)C)C(C)(C)CCC1,none,0,40,536.888,300,0,7,292,275,4.362,4.362,4.454,4.362,0.000,4.354,-0.008,4.368,31.89,True,data/ligands/beta_carotene.sdf,4.354
+Farnesyl diphosphate (FPP),CC(C)=CCC/C(C)=C/CC/C(C)=C/COP(=O)(O)OP(=O)(O)O,none,0,24,382.330,300,0,0,272,88,3.483,3.946,4.594,3.483,0.000,3.812,+0.329,3.557,21.02,True,data/ligands/farnesyl_diphosphate_fpp.sdf,3.483
+Nile red,CCN(CC)c1ccc2nc3c4ccccc4c(=O)cc-3oc2c1,none,0,24,318.376,300,0,0,300,300,4.228,4.228,4.228,4.228,0.000,4.228,-0.000,4.313,15.82,True,data/ligands/nile_red.sdf,4.228
+Coumarin-7,CCN(CC)c1ccc2cc(-c3nc4ccccc4[nH]3)c(=O)oc2c1,none,0,25,333.391,300,0,0,300,300,3.908,3.908,4.058,3.908,0.000,3.908,+0.000,3.999,17.61,True,data/ligands/coumarin_7.sdf,3.908
+Methyl orange,CN(C)c1ccc(/N=N/c2ccc(S(=O)(=O)[O-])cc2)cc1,counter-ion removed: [Na+]; E/Z set,-1,21,304.351,300,0,0,300,300,3.148,3.148,3.165,3.148,0.000,3.148,-0.000,3.215,16.90,True,data/ligands/methyl_orange.sdf,3.148
+Anthracene,c1ccc2cc3ccccc3cc2c1,none,0,14,178.234,300,0,0,300,300,3.243,3.243,3.243,3.243,0.000,3.243,+0.000,3.482,11.02,True,data/ligands/anthracene.sdf,3.243

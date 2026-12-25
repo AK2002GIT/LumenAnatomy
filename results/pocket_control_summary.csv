@@ -1,0 +1,9 @@
+item,value,detail
+pass_rule_applied, FALLBACK,no clean published rate for Vina 1.2.7 on the Astex Diverse Set; needs 3 of 5 benchmark and 2 of 3 matched
+benchmark_within_2A,2 of 5,1G9V:4.393 1GKC:1.187 1GM8:3.273 1GPK:4.278 1HNN:1.027
+matched_within_2A,0 of 3,4TKJ:PLM:4.666 6S2M:PLM:3.167 6S2S:PLM:3.965
+pocket_control_result,FAIL,Outcome 2
+anchor_6EIZ_farnesol_buriedness,0.9668,measured by the same code and reported beside the controls; changes no REDOCK number
+label_in_force,"Inconclusive, test not sensitive",unchanged by POCKETCTRL whichever way it falls
+role,"pipeline control, not a barrel result",every POCKETCTRL number is labelled a pipeline control and never a barrel result
+posthoc,post hoc,

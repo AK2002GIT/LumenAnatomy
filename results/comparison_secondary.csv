@@ -1,0 +1,13 @@
+set,quantity,value,lig_lo,lig_hi,bar_lo,bar_hi,wider,label
+"secondary, 114 cases, 0/1 outcome",DOCK,0.293584,0.155103,0.558114,-0.102738,0.552604,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",P1_V,0.258840,0.089562,0.466035,-0.061120,0.453871,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",GEOM,0.387404,0.061580,0.585440,0.043558,0.617474,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",HYDRO,0.139068,-0.166870,0.252404,-0.000060,0.265367,whole-ligand,
+"secondary, 114 cases, 0/1 outcome",P0_L,-0.075205,-0.258187,0.201191,-0.238108,0.162562,whole-ligand,
+"secondary, 114 cases, 0/1 outcome",P0_B,0.413849,0.081719,0.586570,0.071046,0.641296,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",P2_minus_P1,0.093820,-0.289362,0.241511,-0.127531,0.345463,whole-ligand,Inconclusive
+"secondary, 114 cases, 0/1 outcome",P2_minus_P0_L,0.462609,-0.037347,0.774817,-0.072642,0.822002,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",P2_minus_P0_B,-0.026445,-0.051269,0.027769,-0.069913,0.017447,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",P2_minus_P1_V,0.128564,-0.330303,0.398737,-0.154306,0.339797,whole-ligand,
+"secondary, 114 cases, 0/1 outcome",P2_minus_P3,0.248336,0.117327,0.502416,-0.026566,0.493566,whole-barrel,
+"secondary, 114 cases, 0/1 outcome",P3_minus_P1,-0.154516,-0.604643,0.032137,-0.458468,0.304005,whole-barrel,

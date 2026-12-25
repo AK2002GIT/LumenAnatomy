@@ -1,0 +1,11 @@
+quantity,value
+non-polymer instances searched,257
+candidate guests found,12
+lumen-located,12
+surface-located,0
+prepared and re-docked,11
+found and not dockable,1
+PASS at 2.0 A,0
+FAIL at 2.0 A,11
+reading,Outcome 3
+additive list sha256,2133f27d0d8911eba724385da754870e8eb5c7283c2f0024b79f3c489d8a8509

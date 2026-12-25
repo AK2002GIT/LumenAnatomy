@@ -1,0 +1,18 @@
+quantity,value
+barrels with the global minimum in the portal zone,14
+barrels with the global minimum mid-channel,47
+capacity count stacked_A3,27
+capacity count stacked_re,27
+capacity count sbs_A3,26
+capacity count sbs_re,1
+capacity count none_A3,383
+capacity count none_re,468
+ pos_with_sc,1378
+ pairs_supported,13782
+ unsup_dph,1560
+ unsup_far,1529
+ avail_dph,5657
+reading,Outcome 1
+reading,Outcome 2
+,"surveyed, not fitted"
+statsmodels,0.15.0

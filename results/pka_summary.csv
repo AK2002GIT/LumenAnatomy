@@ -1,0 +1,2 @@
+item,level,status,propka_version,smoke_barrel,smoke_seconds,wildtype_groups,mutant_rows,propka_runs,failed_runs,per_chain_pka_values,detail
+23,5,RUN,3.5.1,4PNA,0.15,2644,17078,3267,0,14644,"one row per barrel, sequence position, candidate and chain; the four candidates outside level 5 carry one row each marked outside it; placeability at level 2 is a column and never a filter"

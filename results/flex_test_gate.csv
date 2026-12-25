@@ -1,0 +1,15 @@
+item,value,detail
+gate_rule,"median torsions H minus median torsions L, at least 6",", fixed before any number of this test existed"
+group_H_size,8,of the 8 (e) 3 fixes
+group_L_size,8,of the 8 (e) 3 fixes
+group_H_entries,1HVY 1HWI 1KZK 1R1H 1R55 1R58 1UML 1VCJ,1HVY:D16:9 1HWI:115:10 1KZK:JE2:12 1R1H:BIR:10 1R55:097:10 1R58:AO5:10 1UML:FR4:11 1VCJ:IBA:10
+group_L_entries,1HQ2 1HWW 1LRH 1N1M 1P2Y 1SQN 1W1P 1YV3,1HQ2:PH2:2 1HWW:SWA:3 1LRH:NLA:2 1N1M:A3M:3 1P2Y:NCT:1 1SQN:NDR:1 1W1P:GIO:0 1YV3:BIT:2
+median_torsions_H,10.0,"primary measure, BRANCH count"
+median_torsions_L,2.0,"primary measure, BRANCH count"
+median_difference,8.0,H minus L
+gate,PASS,"the stratification worked: the median torsion counts differ by 8.0, at or above the 6 the gate requires. The test may run. The sixteen are docked at DEEPCTRL's settings in section 5 and outcomes A, B and C are applied in section 6."
+ranks_read,none,POINT 10: the gate is checked before any rank is read
+label_in_force,"Inconclusive, test not sensitive","unchanged under every outcome"
+role,"pipeline control, not a barrel result",every number of this test
+posthoc,post hoc,
+standing,unchanged," test set. The nine DEEPCTRL discovery ranks are NOT test data. The site-class claim is dropped whatever this returns. POCKETCTRL's FAIL, DEEPCTRL's Outcome 2, every predictor, every verdict and the overall result are untouched (h)."

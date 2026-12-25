@@ -1,0 +1,10 @@
+run_id,receptor,maps,scoring,exhaustiveness,seed,top_score_kcal_mol,rmsd_top_A,copy_of_top,first_rank_within_2A,best_rmsd_any_pose_A,n_poses,all_scores,seconds,out_md5,note
+primary,6EIZ,6EIZ_primary,ad4,32,20261031,-5.218,6.882,B,none,6.882,9,-5.22 -5.21 -5.19 -5.14 -5.13 -5.13 -5.13 -5.12 -5.11,14.0,53f7559f9ce3eef23be71c0de1d5894d,
+repeat,6EIZ,6EIZ_primary,ad4,32,20261031,-5.218,6.882,B,none,6.882,9,-5.22 -5.21 -5.19 -5.14 -5.13 -5.13 -5.13 -5.12 -5.11,14.4,53f7559f9ce3eef23be71c0de1d5894d,
+seed2,6EIZ,6EIZ_primary,ad4,32,20261107,-5.231,9.014,B,none,8.139,9,-5.23 -5.19 -5.18 -5.17 -5.15 -5.11 -5.10 -5.09 -5.09,15.3,f6cb9c0538c476f0cafe91fb0901dd2e,
+exh8,6EIZ,6EIZ_primary,ad4,8,20261031,-5.287,9.389,B,none,5.946,9,-5.29 -5.23 -5.14 -5.13 -5.12 -5.11 -5.11 -5.09 -5.01,5.2,27a7387cebd6797294c95ae308f0aefc,
+exh64,6EIZ,6EIZ_primary,ad4,64,20261031,-5.258,9.054,B,none,8.078,9,-5.26 -5.21 -5.21 -5.18 -5.14 -5.13 -5.12 -5.11 -5.09,34.3,1d556af2854dcf952bdfb1f973d9f87c,
+whole_box,6EIZ,6EIZ_whole,ad4,32,20261031,-5.242,7.811,B,none,7.104,9,-5.24 -5.17 -5.15 -5.09 -5.06 -5.04 -4.93 -4.92 -4.87,21.6,9bc9a1382fb02abdbe6756aa864b65b7,
+crossdock_4PN9,4PN9,4PN9_primary,ad4,32,20261031,-5.257,9.100,B,none,8.165,9,-5.26 -5.22 -5.21 -5.17 -5.17 -5.16 -5.16 -5.16 -5.12,14.8,05caa8062c2dd722e251b1b9353fb4cb,
+crystal_score_only_ad4,6EIZ,6EIZ_primary,ad4,,,-5.000,,,,,,,0.6,,
+crystal_local_only_ad4,6EIZ,6EIZ_primary,ad4,,,-5.099,0.720,,,,,,0.6,c6a8ae3e2e4a50d863d8f3cb95be5acc,
